@@ -1,7 +1,25 @@
 {
-"updated": "2026-12-13T15:12:29-0500",
-"count": 335,
+"updated": "2026-12-13T15:18:17-0500",
+"count": 337,
 "items": [
+{
+"productId": "1042765048",
+"url": "https://www.depop.com/products/shopellarosg-blue-sweet-v-neck-hollow-high-2aec/",
+"title": "Blue sweet v-neck hollow high waist slimming line dress",
+"colour": "Blue",
+"size": "M",
+"posted_at": "2026-12-13T15:16:43-0500",
+"img": "mac/img/1042765048.jpg"
+},
+{
+"productId": "1042762080",
+"url": "https://www.depop.com/products/shopellarosi-blue-light-washed-loose-round-e2f8/",
+"title": "Blue light washed loose round neck zipper denim jacket",
+"colour": "Blue",
+"size": "M",
+"posted_at": "2026-12-13T15:14:59-0500",
+"img": "mac/img/1042762080.jpg"
+},
 {
 "productId": "1042754082",
 "url": "https://www.depop.com/products/shopellarwse-white-milky-knitted-cardigan-outer-b1b6/",
@@ -66,13 +84,13 @@
 "img": "mac/img/1042691661.jpg"
 },
 {
-"productId": "1042683325",
-"url": "https://www.depop.com/products/shopellaro6e-black-loose-trousers-pants-brand-82ef/",
+"productId": "1042678161",
+"url": "https://www.depop.com/products/shopellajose-black-loose-trousers-pants-brand-59b2/",
 "title": "Black loose trousers pants",
 "colour": "Black",
 "size": "M",
 "posted_at": "2026-12-13T14:28:39-0500",
-"img": "mac/img/1042683325.jpg"
+"img": "mac/img/1042678161.jpg"
 },
 {
 "productId": "1042675538",
