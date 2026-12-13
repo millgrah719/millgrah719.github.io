@@ -1,7 +1,34 @@
 {
-"updated": "2026-12-13T12:01:09-0500",
-"count": 279,
+"updated": "2026-12-13T12:06:22-0500",
+"count": 282,
 "items": [
+{
+"productId": "1042460340",
+"url": "https://www.depop.com/products/snopellarose-black-slim-fit-slit-long-dress-7471/",
+"title": "Black slim-fit slit long dress",
+"colour": "Black",
+"size": "M",
+"posted_at": "2026-12-13T12:05:40-0500",
+"img": "mac/img/1042460340.jpg"
+},
+{
+"productId": "1042458109",
+"url": "https://www.depop.com/products/shopelladose-black-slim-fit-slimming-slit-9c47/",
+"title": "Black slim fit slimming slit midi dress",
+"colour": "Black",
+"size": "M",
+"posted_at": "2026-12-13T12:04:03-0500",
+"img": "mac/img/1042458109.jpg"
+},
+{
+"productId": "1042455791",
+"url": "https://www.depop.com/products/shopellarzse-black-slim-hollow-split-dress-a529/",
+"title": "Black slim hollow split dress",
+"colour": "Black",
+"size": "M",
+"posted_at": "2026-12-13T12:02:26-0500",
+"img": "mac/img/1042455791.jpg"
+},
 {
 "productId": "1042453147",
 "url": "https://www.depop.com/products/shopellarone-black-sling-dress-slim-fit-4dbd/",
