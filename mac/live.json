@@ -1,7 +1,34 @@
 {
-"updated": "2026-12-13T13:35:42-0500",
-"count": 308,
+"updated": "2026-12-13T13:40:56-0500",
+"count": 311,
 "items": [
+{
+"productId": "1042602344",
+"url": "https://www.depop.com/products/shope7larose-pink-lace-up-pregnant-swing-long-ba60/",
+"title": "Pink lace-up pregnant swing long dress",
+"colour": "Pink",
+"size": "M",
+"posted_at": "2026-12-13T13:39:46-0500",
+"img": "mac/img/1042602344.jpg"
+},
+{
+"productId": "1042599421",
+"url": "https://www.depop.com/products/shopeljarose-brown-v-neck-lace-jacquard-knitted-8c87/",
+"title": "Brown v-neck lace jacquard knitted top",
+"colour": "Brown",
+"size": "M",
+"posted_at": "2026-12-13T13:37:57-0500",
+"img": "mac/img/1042599421.jpg"
+},
+{
+"productId": "1042597353",
+"url": "https://www.depop.com/products/shopwllarose-black-halterneck-t-shirt-backless-sleeveless-8dce/",
+"title": "Black halterneck t-shirt backless sleeveless top",
+"colour": "Black",
+"size": "M",
+"posted_at": "2026-12-13T13:36:38-0500",
+"img": "mac/img/1042597353.jpg"
+},
 {
 "productId": "1042591147",
 "url": "https://www.depop.com/products/shopelljrose-black-mid-length-wool-cotton-padded-jacket-1344/",
