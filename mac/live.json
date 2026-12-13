@@ -1,7 +1,34 @@
 {
-"updated": "2026-12-13T18:15:03-0500",
-"count": 356,
+"updated": "2026-12-13T18:20:23-0500",
+"count": 359,
 "items": [
+{
+"productId": "1043082573",
+"url": "https://www.depop.com/products/shopehlarose-white-striped-lapel-sweater-brand-df7d/",
+"title": "White striped lapel sweater",
+"colour": "White",
+"size": "M",
+"posted_at": "2026-12-13T18:19:43-0500",
+"img": "mac/img/1043082573.jpg"
+},
+{
+"productId": "1043080368",
+"url": "https://www.depop.com/products/shtpellarose-blue-elastic-waist-half-length-denim-6d69/",
+"title": "Blue elastic waist half-length denim cake dress",
+"colour": "Blue",
+"size": "M",
+"posted_at": "2026-12-13T18:18:27-0500",
+"img": "mac/img/1043080368.jpg"
+},
+{
+"productId": "1043077882",
+"url": "https://www.depop.com/products/shopellarjse-white-versatile-long-sleeve-top-brand-1753/",
+"title": "White versatile long-sleeve top",
+"colour": "White",
+"size": "M",
+"posted_at": "2026-12-13T18:16:57-0500",
+"img": "mac/img/1043077882.jpg"
+},
 {
 "productId": "1043052464",
 "url": "https://www.depop.com/products/shopellarise-white-dignified-hollow-cardigan-outer-29cd/",
