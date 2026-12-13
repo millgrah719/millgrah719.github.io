@@ -1,7 +1,25 @@
 {
-"updated": "2026-12-13T13:30:27-0500",
-"count": 306,
+"updated": "2026-12-13T13:35:42-0500",
+"count": 308,
 "items": [
+{
+"productId": "1042591147",
+"url": "https://www.depop.com/products/shopelljrose-black-mid-length-wool-cotton-padded-jacket-1344/",
+"title": "Black mid-length wool cotton-padded jacket",
+"colour": "Black",
+"size": "M",
+"posted_at": "2026-12-13T13:32:47-0500",
+"img": "mac/img/1042591147.jpg"
+},
+{
+"productId": "1042589332",
+"url": "https://www.depop.com/products/shopellarqse-white-lace-stitching-long-sleeved-shirt-d16f/",
+"title": "White lace stitching long-sleeved shirt",
+"colour": "White",
+"size": "M",
+"posted_at": "2026-12-13T13:31:34-0500",
+"img": "mac/img/1042589332.jpg"
+},
 {
 "productId": "1042587592",
 "url": "https://www.depop.com/products/sbopellarose-black-wave-rhombus-plaid-slimming-f6f9/",
