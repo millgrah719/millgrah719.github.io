@@ -1,7 +1,25 @@
 {
-"updated": "2026-12-13T05:50:40-0500",
-"count": 265,
+"updated": "2026-12-13T05:55:55-0500",
+"count": 267,
 "items": [
+{
+"productId": "1042183799",
+"url": "https://www.depop.com/products/shopellaros2-khaki-high-waisted-pleated-wide-715c/",
+"title": "Khaki high waisted pleated wide leg pants",
+"colour": "Khaki",
+"size": "M",
+"posted_at": "2026-12-13T05:54:49-0500",
+"img": "mac/img/1042183799.jpg"
+},
+{
+"productId": "1042183550",
+"url": "https://www.depop.com/products/shopelsarose-cream-loose-pleated-hem-sleeveless-531c/",
+"title": "Cream loose pleated hem sleeveless vest top",
+"colour": "Cream",
+"size": "M",
+"posted_at": "2026-12-13T05:53:33-0500",
+"img": "mac/img/1042183550.jpg"
+},
 {
 "productId": "1042182921",
 "url": "https://www.depop.com/products/shzpellarose-green-plaid-fake-pocket-long-f781/",
