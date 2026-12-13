@@ -1,7 +1,43 @@
 {
-"updated": "2026-12-13T02:09:20-0500",
-"count": 232,
+"updated": "2026-12-13T02:17:30-0500",
+"count": 236,
 "items": [
+{
+"productId": "1042121419",
+"url": "https://www.depop.com/products/shopellarose-cream-thick-knit-rolled-neck-f739/",
+"title": "Cream thick knit rolled neck oversized sweater",
+"colour": "Cream",
+"size": "M",
+"posted_at": "2026-12-13T02:14:58-0500",
+"img": "mac/img/1042121419.jpg"
+},
+{
+"productId": "1042120533",
+"url": "https://www.depop.com/products/shopwllarose-blue-long-sleeve-crew-neck-95ba/",
+"title": "Blue long sleeve crew neck sweater",
+"colour": "Blue",
+"size": "M",
+"posted_at": "2026-12-13T02:13:06-0500",
+"img": "mac/img/1042120533.jpg"
+},
+{
+"productId": "1042119645",
+"url": "https://www.depop.com/products/shopellaaose-cream-zip-front-stand-collar-0bee/",
+"title": "Cream zip front stand collar knit jacket",
+"colour": "Cream",
+"size": "One size",
+"posted_at": "2026-12-13T02:11:11-0500",
+"img": "mac/img/1042119645.jpg"
+},
+{
+"productId": "1042119166",
+"url": "https://www.depop.com/products/shopellaroue-cream-long-sleeve-mock-neck-fcdc/",
+"title": "Cream long sleeve mock neck fitted midi dress",
+"colour": "Cream",
+"size": "M",
+"posted_at": "2026-12-13T02:10:05-0500",
+"img": "mac/img/1042119166.jpg"
+},
 {
 "productId": "1042115042",
 "url": "https://www.depop.com/products/shopellasose-white-sleeveless-tiered-maxi-dress-79d2/",
