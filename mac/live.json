@@ -1,7 +1,34 @@
 {
-"updated": "2026-12-13T05:40:16-0500",
-"count": 260,
+"updated": "2026-12-13T05:45:29-0500",
+"count": 263,
 "items": [
+{
+"productId": "1042181467",
+"url": "https://www.depop.com/products/shopell8rose-green-dark-middle-east-headscarf-09a3/",
+"title": "Green dark middle east headscarf dress",
+"colour": "Green",
+"size": "One size",
+"posted_at": "2026-12-13T05:43:57-0500",
+"img": "mac/img/1042181467.jpg"
+},
+{
+"productId": "1042181095",
+"url": "https://www.depop.com/products/shopellarzse-cream-middle-east-headscarf-dress-53ed/",
+"title": "Cream middle east headscarf dress",
+"colour": "Cream",
+"size": "One size",
+"posted_at": "2026-12-13T05:41:58-0500",
+"img": "mac/img/1042181095.jpg"
+},
+{
+"productId": "1042180742",
+"url": "https://www.depop.com/products/shopel9arose-blue-denim-drawstring-waist-maxi-8916/",
+"title": "Blue denim drawstring waist maxi skirt",
+"colour": "Blue",
+"size": "M",
+"posted_at": "2026-12-13T05:40:28-0500",
+"img": "mac/img/1042180742.jpg"
+},
 {
 "productId": "1042180411",
 "url": "https://www.depop.com/products/shope8larose-navy-corduroy-single-breasted-blazer-b514/",
