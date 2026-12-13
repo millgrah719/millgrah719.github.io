@@ -1,7 +1,25 @@
 {
-"updated": "2026-12-13T05:35:02-0500",
-"count": 258,
+"updated": "2026-12-13T05:40:16-0500",
+"count": 260,
 "items": [
+{
+"productId": "1042180411",
+"url": "https://www.depop.com/products/shope8larose-navy-corduroy-single-breasted-blazer-b514/",
+"title": "Navy corduroy single breasted blazer jacket",
+"colour": "Navy",
+"size": "M",
+"posted_at": "2026-12-13T05:38:40-0500",
+"img": "mac/img/1042180411.jpg"
+},
+{
+"productId": "1042179848",
+"url": "https://www.depop.com/products/shopelvarose-khaki-zip-front-padded-puffer-b2a9/",
+"title": "Khaki zip front padded puffer jacket",
+"colour": "Khaki",
+"size": "One size",
+"posted_at": "2026-12-13T05:35:43-0500",
+"img": "mac/img/1042179848.jpg"
+},
 {
 "productId": "1042179443",
 "url": "https://www.depop.com/products/shopellarooe-green-textured-zip-front-bomber-54d0/",
