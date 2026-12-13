@@ -1,7 +1,52 @@
 {
-"updated": "2026-12-12T23:34:26-0500",
-"count": 203,
+"updated": "2026-12-12T23:46:02-0500",
+"count": 208,
 "items": [
+{
+"productId": "1042012694",
+"url": "https://www.depop.com/products/shoyellarose-blue-washed-denim-zip-utility-5d38/",
+"title": "Blue washed denim zip utility jacket drawstring waist",
+"colour": "Blue",
+"size": "M",
+"posted_at": "2026-12-12T23:42:19-0500",
+"img": "mac/img/1042012694.jpg"
+},
+{
+"productId": "1042011459",
+"url": "https://www.depop.com/products/shopellarose-pink-short-sleeve-button-front-f453/",
+"title": "Pink short sleeve button front knit polo top",
+"colour": "Pink",
+"size": "M",
+"posted_at": "2026-12-12T23:41:06-0500",
+"img": "mac/img/1042011459.jpg"
+},
+{
+"productId": "1042010285",
+"url": "https://www.depop.com/products/shkpellarose-blue-cable-knit-long-sleeve-811a/",
+"title": "Blue cable knit long sleeve sweater mini dress",
+"colour": "Blue",
+"size": "M",
+"posted_at": "2026-12-12T23:39:50-0500",
+"img": "mac/img/1042010285.jpg"
+},
+{
+"productId": "1042009332",
+"url": "https://www.depop.com/products/s3opellarose-grey-short-sleeve-button-front-e4b5/",
+"title": "Grey short sleeve button front knit polo top",
+"colour": "Grey",
+"size": "M",
+"posted_at": "2026-12-12T23:38:56-0500",
+"img": "mac/img/1042009332.jpg"
+},
+{
+"productId": "1042005786",
+"url": "https://www.depop.com/products/shopeplarose-white-chiffon-flowy-maxi-skirt-5671/",
+"title": "White chiffon flowy maxi skirt elastic waist",
+"colour": "White",
+"size": "One size",
+"posted_at": "2026-12-12T23:35:23-0500",
+"img": "mac/img/1042005786.jpg"
+},
 {
 "productId": "1042004708",
 "url": "https://www.depop.com/products/shopellaaose-white-square-neck-puff-sleeve-9478/",
