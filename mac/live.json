@@ -1,7 +1,25 @@
 {
-"updated": "2026-12-13T14:13:01-0500",
-"count": 323,
+"updated": "2026-12-13T14:18:26-0500",
+"count": 325,
 "items": [
+{
+"productId": "1042663940",
+"url": "https://www.depop.com/products/shopellarosz-black-off-shoulder-tassel-slim-fit-97a1/",
+"title": "Black off-shoulder tassel slim fit skirt",
+"colour": "Black",
+"size": "M",
+"posted_at": "2026-12-13T14:16:58-0500",
+"img": "mac/img/1042663940.jpg"
+},
+{
+"productId": "1042661076",
+"url": "https://www.depop.com/products/shopkllarose-black-loose-all-match-jacket-brand-2df0/",
+"title": "Black loose all-match jacket",
+"colour": "Black",
+"size": "M",
+"posted_at": "2026-12-13T14:15:25-0500",
+"img": "mac/img/1042661076.jpg"
+},
 {
 "productId": "1042656423",
 "url": "https://www.depop.com/products/shopellaros9-black-suspender-skirt-student-denim-e57d/",
