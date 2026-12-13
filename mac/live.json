@@ -1,7 +1,25 @@
 {
-"updated": "2026-12-13T05:55:55-0500",
-"count": 267,
+"updated": "2026-12-13T06:01:11-0500",
+"count": 269,
 "items": [
+{
+"productId": "1042184215",
+"url": "https://www.depop.com/products/shopellarore-cream-high-waisted-drawstring-tapered-4a55/",
+"title": "Cream high waisted drawstring tapered pants",
+"colour": "Cream",
+"size": "M",
+"posted_at": "2026-12-13T05:57:06-0500",
+"img": "mac/img/1042184215.jpg"
+},
+{
+"productId": "1042184026",
+"url": "https://www.depop.com/products/smopellarose-pink-tiered-ruffle-maxi-skirt-bdf3/",
+"title": "Pink tiered ruffle maxi skirt",
+"colour": "Pink",
+"size": "One size",
+"posted_at": "2026-12-13T05:55:59-0500",
+"img": "mac/img/1042184026.jpg"
+},
 {
 "productId": "1042183799",
 "url": "https://www.depop.com/products/shopellaros2-khaki-high-waisted-pleated-wide-715c/",
