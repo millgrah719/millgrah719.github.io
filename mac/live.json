@@ -1,7 +1,61 @@
 {
-"updated": "2026-12-13T01:22:28-0500",
-"count": 218,
+"updated": "2026-12-13T01:31:12-0500",
+"count": 224,
 "items": [
+{
+"productId": "1042098093",
+"url": "https://www.depop.com/products/sho7ellarose-pink-floral-strapless-ruched-mini-6e23/",
+"title": "Pink floral strapless ruched mini dress",
+"colour": "Pink",
+"size": "M",
+"posted_at": "2026-12-13T01:30:18-0500",
+"img": "mac/img/1042098093.jpg"
+},
+{
+"productId": "1042096815",
+"url": "https://www.depop.com/products/shopelrarose-red-sleeveless-tie-front-mini-95fb/",
+"title": "Red sleeveless tie front mini dress",
+"colour": "Red",
+"size": "M",
+"posted_at": "2026-12-13T01:28:00-0500",
+"img": "mac/img/1042096815.jpg"
+},
+{
+"productId": "1042096087",
+"url": "https://www.depop.com/products/shopelmarose-grey-striped-sleeveless-button-strap-8faa/",
+"title": "Grey striped sleeveless button strap shift dress",
+"colour": "Grey",
+"size": "M",
+"posted_at": "2026-12-13T01:26:43-0500",
+"img": "mac/img/1042096087.jpg"
+},
+{
+"productId": "1042095288",
+"url": "https://www.depop.com/products/shopel8arose-blue-loose-hooded-zip-up-ab19/",
+"title": "Blue loose hooded zip up knit cardigan",
+"colour": "Blue",
+"size": "M",
+"posted_at": "2026-12-13T01:25:28-0500",
+"img": "mac/img/1042095288.jpg"
+},
+{
+"productId": "1042094626",
+"url": "https://www.depop.com/products/shopellarlse-grey-off-shoulder-knit-sweater-1855/",
+"title": "Grey off shoulder knit sweater mini dress",
+"colour": "Grey",
+"size": "M",
+"posted_at": "2026-12-13T01:24:18-0500",
+"img": "mac/img/1042094626.jpg"
+},
+{
+"productId": "1042093924",
+"url": "https://www.depop.com/products/shopellarose-white-fuzzy-knitted-crew-neck-8513/",
+"title": "White fuzzy knitted crew neck button sweater",
+"colour": "White",
+"size": "M",
+"posted_at": "2026-12-13T01:23:04-0500",
+"img": "mac/img/1042093924.jpg"
+},
 {
 "productId": "1042093339",
 "url": "https://www.depop.com/products/s0opellarose-khaki-a-line-midi-skirt-drawstring-58e2/",
