@@ -1,7 +1,70 @@
 {
-"updated": "2026-12-12T23:23:48-0500",
-"count": 196,
+"updated": "2026-12-12T23:34:26-0500",
+"count": 203,
 "items": [
+{
+"productId": "1042004708",
+"url": "https://www.depop.com/products/shopellaaose-white-square-neck-puff-sleeve-9478/",
+"title": "White square neck puff sleeve smocked mini dress",
+"colour": "White",
+"size": "M",
+"posted_at": "2026-12-12T23:34:18-0500",
+"img": "mac/img/1042004708.jpg"
+},
+{
+"productId": "1042003869",
+"url": "https://www.depop.com/products/shopellarose-white-a-line-midi-skirt-drawstring-4b27/",
+"title": "White a-line midi skirt drawstring pockets",
+"colour": "White",
+"size": "M",
+"posted_at": "2026-12-12T23:33:25-0500",
+"img": "mac/img/1042003869.jpg"
+},
+{
+"productId": "1042002315",
+"url": "https://www.depop.com/products/shppellarose-grey-a-line-maxi-skirt-front-a1e9/",
+"title": "Grey a-line maxi skirt front pleat",
+"colour": "Grey",
+"size": "M",
+"posted_at": "2026-12-12T23:31:51-0500",
+"img": "mac/img/1042002315.jpg"
+},
+{
+"productId": "1042001274",
+"url": "https://www.depop.com/products/shapellarose-pink-lace-trim-hem-wide-27d3/",
+"title": "Pink lace trim hem wide leg pants",
+"colour": "Pink",
+"size": "M",
+"posted_at": "2026-12-12T23:30:43-0500",
+"img": "mac/img/1042001274.jpg"
+},
+{
+"productId": "1041999225",
+"url": "https://www.depop.com/products/shppellarose-tan-short-tailored-coat-leather-5aa3/",
+"title": "Tan short tailored coat leather trim",
+"colour": "Tan",
+"size": "M",
+"posted_at": "2026-12-12T23:28:31-0500",
+"img": "mac/img/1041999225.jpg"
+},
+{
+"productId": "1041997620",
+"url": "https://www.depop.com/products/shopellaxose-green-round-neck-long-sleeve-dd9f/",
+"title": "Green round neck long sleeve lace dress",
+"colour": "Green",
+"size": "M",
+"posted_at": "2026-12-12T23:26:59-0500",
+"img": "mac/img/1041997620.jpg"
+},
+{
+"productId": "1041996592",
+"url": "https://www.depop.com/products/shopellardse-black-glossy-vinyl-flared-mini-e4dc/",
+"title": "Black glossy vinyl flared mini skirt",
+"colour": "Black",
+"size": "M",
+"posted_at": "2026-12-12T23:25:54-0500",
+"img": "mac/img/1041996592.jpg"
+},
 {
 "productId": "1041993528",
 "url": "https://www.depop.com/products/shopellarsse-black-loose-lapels-mid-sleeve-large-5cd3/",
