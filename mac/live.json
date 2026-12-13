@@ -1,7 +1,25 @@
 {
-"updated": "2026-12-13T05:24:34-0500",
-"count": 255,
+"updated": "2026-12-13T05:29:50-0500",
+"count": 257,
 "items": [
+{
+"productId": "1042178275",
+"url": "https://www.depop.com/products/shopellqrose-blue-light-cropped-denim-jacket-3bdd/",
+"title": "Blue light cropped denim jacket",
+"colour": "Blue",
+"size": "M",
+"posted_at": "2026-12-13T05:28:09-0500",
+"img": "mac/img/1042178275.jpg"
+},
+{
+"productId": "1042178085",
+"url": "https://www.depop.com/products/shopellaros9-red-ruffle-sleeve-mock-neck-0cef/",
+"title": "Red ruffle sleeve mock neck top",
+"colour": "Red",
+"size": "M",
+"posted_at": "2026-12-13T05:27:09-0500",
+"img": "mac/img/1042178085.jpg"
+},
 {
 "productId": "1042160117",
 "url": "https://www.depop.com/products/shopell8rose-grey-cable-knit-keyhole-neckline-6ec3/",
