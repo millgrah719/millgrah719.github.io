@@ -1,7 +1,34 @@
 {
-"updated": "2026-12-13T01:39:52-0500",
-"count": 226,
+"updated": "2026-12-13T01:48:51-0500",
+"count": 229,
 "items": [
+{
+"productId": "1042107920",
+"url": "https://www.depop.com/products/shopellarose-blue-smocked-flutter-sleeve-tiered-7538/",
+"title": "Blue smocked flutter sleeve tiered maxi dress",
+"colour": "Blue",
+"size": "M",
+"posted_at": "2026-12-13T01:47:35-0500",
+"img": "mac/img/1042107920.jpg"
+},
+{
+"productId": "1042105218",
+"url": "https://www.depop.com/products/shopellajose-cream-mock-neck-tassel-hem-e7b7/",
+"title": "Cream mock neck tassel hem knit maxi sweater dress",
+"colour": "Cream",
+"size": "One size",
+"posted_at": "2026-12-13T01:42:34-0500",
+"img": "mac/img/1042105218.jpg"
+},
+{
+"productId": "1042104117",
+"url": "https://www.depop.com/products/shopelxarose-green-twist-front-cropped-v-35f1/",
+"title": "Green twist front cropped v neck knit sweater",
+"colour": "Green",
+"size": "M",
+"posted_at": "2026-12-13T01:40:28-0500",
+"img": "mac/img/1042104117.jpg"
+},
 {
 "productId": "1042100911",
 "url": "https://www.depop.com/products/s2opellarose-white-loose-lapels-mid-sleeve-large-706f/",
