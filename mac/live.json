@@ -1,7 +1,34 @@
 {
-"updated": "2026-12-14T02:14:42-0500",
-"count": 567,
+"updated": "2026-12-14T02:19:57-0500",
+"count": 570,
 "items": [
+{
+"productId": "1043679950",
+"url": "https://www.depop.com/products/shopelladose-grey-v-neck-pullover-simple-brand-7ce0/",
+"title": "Grey v-neck pullover simple",
+"colour": "Grey",
+"size": "M",
+"posted_at": "2026-12-14T02:19:52-0500",
+"img": "mac/img/1043679950.jpg"
+},
+{
+"productId": "1043679352",
+"url": "https://www.depop.com/products/shope0larose-blue-french-retro-puff-sleeve-68f2/",
+"title": "Blue french retro puff sleeve short shirt",
+"colour": "Blue",
+"size": "M",
+"posted_at": "2026-12-14T02:18:22-0500",
+"img": "mac/img/1043679352.jpg"
+},
+{
+"productId": "1043677951",
+"url": "https://www.depop.com/products/shope0larose-cream-retro-puff-sleeve-polka-466b/",
+"title": "Cream retro puff sleeve polka dot hip skirt socialite",
+"colour": "Cream",
+"size": "M",
+"posted_at": "2026-12-14T02:15:17-0500",
+"img": "mac/img/1043677951.jpg"
+},
 {
 "productId": "1043676894",
 "url": "https://www.depop.com/products/shfpellarose-gold-sequined-long-sleeve-elegant-441e/",
