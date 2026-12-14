@@ -1,7 +1,34 @@
 {
-"updated": "2026-12-14T02:09:28-0500",
-"count": 564,
+"updated": "2026-12-14T02:14:42-0500",
+"count": 567,
 "items": [
+{
+"productId": "1043676894",
+"url": "https://www.depop.com/products/shfpellarose-gold-sequined-long-sleeve-elegant-441e/",
+"title": "Gold sequined long sleeve elegant small blazer",
+"colour": "Gold",
+"size": "M",
+"posted_at": "2026-12-14T02:12:52-0500",
+"img": "mac/img/1043676894.jpg"
+},
+{
+"productId": "1043676414",
+"url": "https://www.depop.com/products/shopelllrose-cream-hooded-pullover-long-sleeve-f4ca/",
+"title": "Cream hooded pullover long sleeve coat",
+"colour": "Cream",
+"size": "M",
+"posted_at": "2026-12-14T02:11:45-0500",
+"img": "mac/img/1043676414.jpg"
+},
+{
+"productId": "1043675673",
+"url": "https://www.depop.com/products/shonellarose-green-glass-personality-mermaid-halter-da4c/",
+"title": "Green glass personality mermaid halter skirt",
+"colour": "Green",
+"size": "M",
+"posted_at": "2026-12-14T02:09:55-0500",
+"img": "mac/img/1043675673.jpg"
+},
 {
 "productId": "1043674693",
 "url": "https://www.depop.com/products/shopellarmse-blue-high-waisted-large-straight-leg-699a/",
