@@ -1,7 +1,25 @@
 {
-"updated": "2026-12-14T15:49:18-0500",
-"count": 671,
+"updated": "2026-12-14T15:54:34-0500",
+"count": 673,
 "items": [
+{
+"productId": "1044351109",
+"url": "https://www.depop.com/products/shopeularose-white-satin-maxi-skirt-brand-7aa8/",
+"title": "White satin maxi skirt",
+"colour": "White",
+"size": "M",
+"posted_at": "2026-12-14T15:51:04-0500",
+"img": "mac/img/1044351109.jpg"
+},
+{
+"productId": "1044349519",
+"url": "https://www.depop.com/products/shopwllarose-cream-stand-collar-button-up-knit-cardigan-d67f/",
+"title": "Cream stand-collar button-up knit cardigan",
+"colour": "Cream",
+"size": "One size",
+"posted_at": "2026-12-14T15:50:09-0500",
+"img": "mac/img/1044349519.jpg"
+},
 {
 "productId": "1044348058",
 "url": "https://www.depop.com/products/shopellarise-orange-high-neck-button-up-knit-cardigan-e354/",
