@@ -1,7 +1,25 @@
 {
-"updated": "2026-12-13T19:34:49-0500",
-"count": 381,
+"updated": "2026-12-13T19:40:03-0500",
+"count": 383,
 "items": [
+{
+"productId": "1043208542",
+"url": "https://www.depop.com/products/shkpellarose-gold-long-sleeve-zipper-foil-8ac7/",
+"title": "Gold long sleeve zipper foil jacket",
+"colour": "Gold",
+"size": "M",
+"posted_at": "2026-12-13T19:36:44-0500",
+"img": "mac/img/1043208542.jpg"
+},
+{
+"productId": "1043206816",
+"url": "https://www.depop.com/products/sropellarose-grey-knitted-jacquard-dress-slim-5f37/",
+"title": "Grey knitted jacquard dress slim fit",
+"colour": "Grey",
+"size": "M",
+"posted_at": "2026-12-13T19:35:38-0500",
+"img": "mac/img/1043206816.jpg"
+},
 {
 "productId": "1043181422",
 "url": "https://www.depop.com/products/shopellaroue-white-warm-double-breasted-coat-c61f/",
