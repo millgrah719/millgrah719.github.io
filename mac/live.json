@@ -1,7 +1,34 @@
 {
-"updated": "2026-12-13T20:28:22-0500",
-"count": 398,
+"updated": "2026-12-13T20:33:39-0500",
+"count": 401,
 "items": [
+{
+"productId": "1043296546",
+"url": "https://www.depop.com/products/shopella4ose-blue-dark-mid-waist-slim-fit-cropped-68d0/",
+"title": "Blue dark mid-waist slim-fit cropped pants ripped tassel",
+"colour": "Blue",
+"size": "M",
+"posted_at": "2026-12-13T20:31:30-0500",
+"img": "mac/img/1043296546.jpg"
+},
+{
+"productId": "1043294349",
+"url": "https://www.depop.com/products/shnpellarose-green-waist-slimming-irregular-pure-103d/",
+"title": "Green waist slimming irregular pure desire dress",
+"colour": "Green",
+"size": "M",
+"posted_at": "2026-12-13T20:30:10-0500",
+"img": "mac/img/1043294349.jpg"
+},
+{
+"productId": "1043292064",
+"url": "https://www.depop.com/products/shopeljarose-red-simple-pure-desire-dress-5750/",
+"title": "Red simple pure desire dress",
+"colour": "Red",
+"size": "M",
+"posted_at": "2026-12-13T20:28:50-0500",
+"img": "mac/img/1043292064.jpg"
+},
 {
 "productId": "1043289726",
 "url": "https://www.depop.com/products/shopqllarose-red-high-waist-tied-spaghetti-strap-22a4/",
