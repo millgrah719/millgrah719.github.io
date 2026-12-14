@@ -1,7 +1,34 @@
 {
-"updated": "2026-12-13T21:16:16-0500",
-"count": 406,
+"updated": "2026-12-13T21:21:32-0500",
+"count": 409,
 "items": [
+{
+"productId": "1043375861",
+"url": "https://www.depop.com/products/shopellawose-blue-dark-christmas-sweater-pullover-0201/",
+"title": "Blue dark christmas sweater pullover knitted jumper long",
+"colour": "Blue",
+"size": "M",
+"posted_at": "2026-12-13T21:20:48-0500",
+"img": "mac/img/1043375861.jpg"
+},
+{
+"productId": "1043373857",
+"url": "https://www.depop.com/products/shopeloarose-green-dark-slim-fit-slit-hip-wrapped-f594/",
+"title": "Green dark slim-fit slit hip-wrapped long dress",
+"colour": "Green",
+"size": "M",
+"posted_at": "2026-12-13T21:19:31-0500",
+"img": "mac/img/1043373857.jpg"
+},
+{
+"productId": "1043371986",
+"url": "https://www.depop.com/products/shop4llarose-blue-sense-niche-frayed-retro-20a5/",
+"title": "Blue sense niche frayed retro high waist denim skirt",
+"colour": "Blue",
+"size": "M",
+"posted_at": "2026-12-13T21:18:17-0500",
+"img": "mac/img/1043371986.jpg"
+},
 {
 "productId": "1043364889",
 "url": "https://www.depop.com/products/shopyllarose-blue-washed-elastic-waist-denim-3632/",
