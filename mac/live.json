@@ -1,7 +1,52 @@
 {
-"updated": "2026-12-14T04:28:40-0500",
-"count": 615,
+"updated": "2026-12-14T04:33:55-0500",
+"count": 620,
 "items": [
+{
+"productId": "1043720402",
+"url": "https://www.depop.com/products/shopelbarose-grey-ribbed-long-sleeve-henley-6dc7/",
+"title": "Grey ribbed long sleeve henley top",
+"colour": "Grey",
+"size": "M",
+"posted_at": "2026-12-14T04:33:48-0500",
+"img": "mac/img/1043720402.jpg"
+},
+{
+"productId": "1043720189",
+"url": "https://www.depop.com/products/shopellagose-white-v-neck-knit-cardigan-brand-5fb5/",
+"title": "White V-neck knit cardigan",
+"colour": "White",
+"size": "One size",
+"posted_at": "2026-12-14T04:32:52-0500",
+"img": "mac/img/1043720189.jpg"
+},
+{
+"productId": "1043719935",
+"url": "https://www.depop.com/products/shope5larose-black-turtleneck-short-sleeve-button-front-e62f/",
+"title": "Black turtleneck short sleeve button-front knit top",
+"colour": "Black",
+"size": "M",
+"posted_at": "2026-12-14T04:31:54-0500",
+"img": "mac/img/1043719935.jpg"
+},
+{
+"productId": "1043719688",
+"url": "https://www.depop.com/products/shovellarose-yellow-cropped-button-knit-cardigan-f5a7/",
+"title": "Yellow cropped button knit cardigan",
+"colour": "Yellow",
+"size": "One size",
+"posted_at": "2026-12-14T04:30:57-0500",
+"img": "mac/img/1043719688.jpg"
+},
+{
+"productId": "1043719493",
+"url": "https://www.depop.com/products/smopellarose-purple-cropped-button-knit-cardigan-dd67/",
+"title": "Purple cropped button knit cardigan",
+"colour": "Purple",
+"size": "One size",
+"posted_at": "2026-12-14T04:30:04-0500",
+"img": "mac/img/1043719493.jpg"
+},
 {
 "productId": "1043717775",
 "url": "https://www.depop.com/products/shoxellarose-black-high-waist-faux-leather-6fa3/",
