@@ -1,7 +1,25 @@
 {
-"updated": "2026-12-14T03:44:33-0500",
-"count": 606,
+"updated": "2026-12-14T03:49:55-0500",
+"count": 608,
 "items": [
+{
+"productId": "1043709673",
+"url": "https://www.depop.com/products/shopel2arose-green-mock-neck-ribbed-long-298e/",
+"title": "Green mock neck ribbed long sleeve sweater",
+"colour": "Green",
+"size": "One size",
+"posted_at": "2026-12-14T03:48:09-0500",
+"img": "mac/img/1043709673.jpg"
+},
+{
+"productId": "1043708801",
+"url": "https://www.depop.com/products/shopeflarose-white-slim-ribbed-turtleneck-sweater-0401/",
+"title": "White slim ribbed turtleneck sweater",
+"colour": "White",
+"size": "One size",
+"posted_at": "2026-12-14T03:45:08-0500",
+"img": "mac/img/1043708801.jpg"
+},
 {
 "productId": "1043708304",
 "url": "https://www.depop.com/products/shope0larose-grey-slim-ribbed-turtleneck-sweater-d5fb/",
