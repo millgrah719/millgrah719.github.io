@@ -1,7 +1,25 @@
 {
-"updated": "2026-12-13T20:50:05-0500",
-"count": 402,
+"updated": "2026-12-13T20:55:18-0500",
+"count": 404,
 "items": [
+{
+"productId": "1043334275",
+"url": "https://www.depop.com/products/shoaellarose-purple-sense-high-slit-dress-8468/",
+"title": "Purple sense high slit dress",
+"colour": "Purple",
+"size": "M",
+"posted_at": "2026-12-13T20:54:25-0500",
+"img": "mac/img/1043334275.jpg"
+},
+{
+"productId": "1043326470",
+"url": "https://www.depop.com/products/shlpellarose-blue-sky-atmosphere-ruffled-collar-a330/",
+"title": "Blue sky atmosphere ruffled collar klein sweater",
+"colour": "Blue",
+"size": "M",
+"posted_at": "2026-12-13T20:50:22-0500",
+"img": "mac/img/1043326470.jpg"
+},
 {
 "productId": "1043307089",
 "url": "https://www.depop.com/products/shopellaros6-blue-high-waist-line-fishtail-da1a/",
