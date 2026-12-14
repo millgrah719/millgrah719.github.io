@@ -1,7 +1,25 @@
 {
-"updated": "2026-12-13T21:42:51-0500",
-"count": 420,
+"updated": "2026-12-13T21:48:04-0500",
+"count": 422,
 "items": [
+{
+"productId": "1043413743",
+"url": "https://www.depop.com/products/shokellarose-red-knitted-round-neck-sleeveless-e815/",
+"title": "Red knitted round neck sleeveless sweater",
+"colour": "Red",
+"size": "M",
+"posted_at": "2026-12-13T21:44:58-0500",
+"img": "mac/img/1043413743.jpg"
+},
+{
+"productId": "1043411223",
+"url": "https://www.depop.com/products/shopella5ose-pink-half-zip-hooded-sweater-regular-b243/",
+"title": "Pink half-zip hooded sweater regular sleeve",
+"colour": "Pink",
+"size": "M",
+"posted_at": "2026-12-13T21:43:15-0500",
+"img": "mac/img/1043411223.jpg"
+},
 {
 "productId": "1043408967",
 "url": "https://www.depop.com/products/shopelwarose-blue-denim-high-waist-wild-9d1e/",
