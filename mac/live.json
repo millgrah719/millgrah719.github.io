@@ -1,7 +1,43 @@
 {
-"updated": "2026-12-13T22:51:32-0500",
-"count": 433,
+"updated": "2026-12-13T22:56:59-0500",
+"count": 437,
 "items": [
+{
+"productId": "1043511871",
+"url": "https://www.depop.com/products/shopzllarose-grey-half-zip-hooded-sweatshirt-f935/",
+"title": "Grey half zip hooded sweatshirt",
+"colour": "Grey",
+"size": "M",
+"posted_at": "2026-12-13T22:55:02-0500",
+"img": "mac/img/1043511871.jpg"
+},
+{
+"productId": "1043510636",
+"url": "https://www.depop.com/products/s0opellarose-pink-bow-preppy-knit-cardigan-1e75/",
+"title": "Pink bow preppy knit cardigan",
+"colour": "Pink",
+"size": "One size",
+"posted_at": "2026-12-13T22:54:05-0500",
+"img": "mac/img/1043510636.jpg"
+},
+{
+"productId": "1043509283",
+"url": "https://www.depop.com/products/shopellaryse-white-slim-long-sleeve-crew-175e/",
+"title": "White slim long sleeve crew neck tee with thumb holes",
+"colour": "White",
+"size": "M",
+"posted_at": "2026-12-13T22:52:58-0500",
+"img": "mac/img/1043509283.jpg"
+},
+{
+"productId": "1043508209",
+"url": "https://www.depop.com/products/shopellcrose-black-slim-long-sleeve-crew-5a71/",
+"title": "Black slim long sleeve crew neck tee with thumb holes",
+"colour": "Black",
+"size": "M",
+"posted_at": "2026-12-13T22:52:06-0500",
+"img": "mac/img/1043508209.jpg"
+},
 {
 "productId": "1043506642",
 "url": "https://www.depop.com/products/shope5larose-white-oversized-off-shoulder-long-796e/",
