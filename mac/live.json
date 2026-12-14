@@ -1,7 +1,34 @@
 {
-"updated": "2026-12-13T19:02:50-0500",
-"count": 374,
+"updated": "2026-12-13T19:08:25-0500",
+"count": 377,
 "items": [
+{
+"productId": "1043161052",
+"url": "https://www.depop.com/products/shopellarase-pink-plaid-faux-pocket-long-6e22/",
+"title": "Pink plaid faux pocket long sleeve wool jacket",
+"colour": "Pink",
+"size": "M",
+"posted_at": "2026-12-13T19:07:03-0500",
+"img": "mac/img/1043161052.jpg"
+},
+{
+"productId": "1043157661",
+"url": "https://www.depop.com/products/shopelljrose-green-army-turn-down-collar-long-916e/",
+"title": "Green army turn-down collar long sleeve dress",
+"colour": "Green",
+"size": "M",
+"posted_at": "2026-12-13T19:04:38-0500",
+"img": "mac/img/1043157661.jpg"
+},
+{
+"productId": "1043155198",
+"url": "https://www.depop.com/products/shopellar6se-red-christmas-loose-long-sleeve-d998/",
+"title": "Red christmas loose long sleeve dress",
+"colour": "Red",
+"size": "M",
+"posted_at": "2026-12-13T19:03:08-0500",
+"img": "mac/img/1043155198.jpg"
+},
 {
 "productId": "1043134336",
 "url": "https://www.depop.com/products/shoptllarose-blue-smocking-slim-fit-floral-9eb7/",
