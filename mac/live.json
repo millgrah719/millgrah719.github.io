@@ -1,7 +1,25 @@
 {
-"updated": "2026-12-14T15:18:02-0500",
-"count": 667,
+"updated": "2026-12-14T15:23:13-0500",
+"count": 669,
 "items": [
+{
+"productId": "1044303069",
+"url": "https://www.depop.com/products/shopeldarose-black-ribbed-half-turtleneck-knit-sweater-7382/",
+"title": "Black Ribbed Half-Turtleneck Knit Sweater",
+"colour": "Black",
+"size": "M",
+"posted_at": "2026-12-14T15:21:49-0500",
+"img": "mac/img/1044303069.jpg"
+},
+{
+"productId": "1044301536",
+"url": "https://www.depop.com/products/scopellarose-grey-oversized-crew-neck-knit-b0d5/",
+"title": "Grey Oversized Crew Neck Knit Sweater",
+"colour": "Grey",
+"size": "M",
+"posted_at": "2026-12-14T15:20:55-0500",
+"img": "mac/img/1044301536.jpg"
+},
 {
 "productId": "1044274462",
 "url": "https://www.depop.com/products/shopelvarose-white-boxy-zip-up-hoodie-fe75/",
