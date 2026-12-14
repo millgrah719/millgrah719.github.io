@@ -1,7 +1,43 @@
 {
-"updated": "2026-12-14T14:57:08-0500",
-"count": 662,
+"updated": "2026-12-14T15:02:22-0500",
+"count": 666,
 "items": [
+{
+"productId": "1044270969",
+"url": "https://www.depop.com/products/shopexlarose-grey-boxy-zip-up-hoodie-da3c/",
+"title": "Grey boxy zip up hoodie",
+"colour": "Grey",
+"size": "M",
+"posted_at": "2026-12-14T15:01:44-0500",
+"img": "mac/img/1044270969.jpg"
+},
+{
+"productId": "1044268731",
+"url": "https://www.depop.com/products/shopel2arose-khaki-ribbed-round-neck-long-45ac/",
+"title": "Khaki ribbed round neck long sleeve top",
+"colour": "Khaki",
+"size": "M",
+"posted_at": "2026-12-14T15:00:20-0500",
+"img": "mac/img/1044268731.jpg"
+},
+{
+"productId": "1044267124",
+"url": "https://www.depop.com/products/shopellgrose-pink-ribbed-crew-neck-long-bac9/",
+"title": "Pink ribbed crew neck long sleeve top",
+"colour": "Pink",
+"size": "M",
+"posted_at": "2026-12-14T14:59:19-0500",
+"img": "mac/img/1044267124.jpg"
+},
+{
+"productId": "1044265845",
+"url": "https://www.depop.com/products/shopellarxse-grey-loose-fleece-zip-up-aa60/",
+"title": "Grey loose fleece zip up hooded sweatshirt",
+"colour": "Grey",
+"size": "M",
+"posted_at": "2026-12-14T14:58:26-0500",
+"img": "mac/img/1044265845.jpg"
+},
 {
 "productId": "1044263612",
 "url": "https://www.depop.com/products/shopellarose-oversized-striped-long-sleeve-tee-9cdb/",
