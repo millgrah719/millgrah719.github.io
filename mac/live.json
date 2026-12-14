@@ -1,7 +1,34 @@
 {
-"updated": "2026-12-14T00:29:28-0500",
-"count": 479,
+"updated": "2026-12-14T00:34:46-0500",
+"count": 482,
 "items": [
+{
+"productId": "1043615790",
+"url": "https://www.depop.com/products/shopell8rose-khaki-chunky-textured-knit-crew-f97a/",
+"title": "Khaki chunky textured knit crew neck sweater",
+"colour": "Khaki",
+"size": "M",
+"posted_at": "2026-12-14T00:34:05-0500",
+"img": "mac/img/1043615790.jpg"
+},
+{
+"productId": "1043614804",
+"url": "https://www.depop.com/products/shopellar2se-green-bubble-knit-mock-neck-5583/",
+"title": "Green bubble knit mock neck cropped sweater",
+"colour": "Green",
+"size": "M",
+"posted_at": "2026-12-14T00:33:02-0500",
+"img": "mac/img/1043614804.jpg"
+},
+{
+"productId": "1043612023",
+"url": "https://www.depop.com/products/shonellarose-grey-dark-pleated-mini-skirt-21af/",
+"title": "Grey dark pleated mini skirt",
+"colour": "Grey",
+"size": "M",
+"posted_at": "2026-12-14T00:29:49-0500",
+"img": "mac/img/1043612023.jpg"
+},
 {
 "productId": "1043611161",
 "url": "https://www.depop.com/products/shopellarohe-cream-printed-v-neck-sleeveless-0ea7/",
