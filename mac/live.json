@@ -1,7 +1,34 @@
 {
-"updated": "2026-12-13T20:01:59-0500",
-"count": 389,
+"updated": "2026-12-13T20:07:14-0500",
+"count": 392,
 "items": [
+{
+"productId": "1043255414",
+"url": "https://www.depop.com/products/shopellauose-red-dahlia-pleated-detail-ruffle-c577/",
+"title": "Red dahlia pleated detail ruffle short sleeve",
+"colour": "Red",
+"size": "M",
+"posted_at": "2026-12-13T20:06:21-0500",
+"img": "mac/img/1043255414.jpg"
+},
+{
+"productId": "1043253170",
+"url": "https://www.depop.com/products/shopellarise-blue-elegant-off-shoulder-denim-high-10fc/",
+"title": "Blue elegant off-shoulder denim high waist short coat",
+"colour": "Blue",
+"size": "M",
+"posted_at": "2026-12-13T20:04:57-0500",
+"img": "mac/img/1043253170.jpg"
+},
+{
+"productId": "1043250741",
+"url": "https://www.depop.com/products/shopellaros1-blue-dark-washed-denim-waist-tight-5301/",
+"title": "Blue dark washed denim waist-tight decorative pocket short",
+"colour": "Blue",
+"size": "M",
+"posted_at": "2026-12-13T20:03:24-0500",
+"img": "mac/img/1043250741.jpg"
+},
 {
 "productId": "1043234467",
 "url": "https://www.depop.com/products/shipellarose-silver-deep-v-neck-slim-fit-off-the-shoulder-2fab/",
