@@ -1,7 +1,34 @@
 {
-"updated": "2026-12-15T17:33:50-0500",
-"count": 1307,
+"updated": "2026-12-15T17:39:04-0500",
+"count": 1310,
 "items": [
+{
+"productId": "1046040687",
+"url": "https://www.depop.com/products/shopellarrse-grey-casual-wide-leg-long-198b/",
+"title": "Grey casual wide leg long jeans",
+"colour": "Grey",
+"size": "M",
+"posted_at": "2026-12-15T17:39:01-0500",
+"img": "mac/img/1046040687.jpg"
+},
+{
+"productId": "1046037795",
+"url": "https://www.depop.com/products/shopellaros8-green-oversized-crewneck-sweatshirt-brand-4ebe/",
+"title": "Green oversized crewneck sweatshirt",
+"colour": "Green",
+"size": "M",
+"posted_at": "2026-12-15T17:37:02-0500",
+"img": "mac/img/1046037795.jpg"
+},
+{
+"productId": "1046035505",
+"url": "https://www.depop.com/products/shopellagose-brown-cotton-linen-button-wide-7cdc/",
+"title": "Brown cotton linen button wide leg capri pants",
+"colour": "Brown",
+"size": "M",
+"posted_at": "2026-12-15T17:35:38-0500",
+"img": "mac/img/1046035505.jpg"
+},
 {
 "productId": "1046032665",
 "url": "https://www.depop.com/products/sfopellarose-black-high-waist-drawstring-pleated-66bc/",
