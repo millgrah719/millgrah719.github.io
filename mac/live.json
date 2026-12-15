@@ -1,7 +1,25 @@
 {
-"updated": "2026-12-15T16:15:04-0500",
-"count": 1272,
+"updated": "2026-12-15T16:20:25-0500",
+"count": 1274,
 "items": [
+{
+"productId": "1045920698",
+"url": "https://www.depop.com/products/shopellxrose-burgundy-short-zip-collared-wool-7206/",
+"title": "Burgundy short zip collared wool blend jacket",
+"colour": "Burgundy",
+"size": "M",
+"posted_at": "2026-12-15T16:19:51-0500",
+"img": "mac/img/1045920698.jpg"
+},
+{
+"productId": "1045918407",
+"url": "https://www.depop.com/products/shopellgrose-white-oversized-fleece-pullover-hoodie-5fab/",
+"title": "White oversized fleece pullover hoodie",
+"colour": "White",
+"size": "M",
+"posted_at": "2026-12-15T16:18:21-0500",
+"img": "mac/img/1045918407.jpg"
+},
 {
 "productId": "1045911772",
 "url": "https://www.depop.com/products/shopellaroge-green-ribbed-knit-long-sleeve-2828/",
