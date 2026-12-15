@@ -1,7 +1,52 @@
 {
-"updated": "2026-12-15T00:03:01-0500",
-"count": 940,
+"updated": "2026-12-15T00:08:18-0500",
+"count": 945,
 "items": [
+{
+"productId": "1045109878",
+"url": "https://www.depop.com/products/shhpellarose-red-long-hooded-loose-trench-05d6/",
+"title": "Red long hooded loose trench coat",
+"colour": "Red",
+"size": "M",
+"posted_at": "2026-12-15T00:07:51-0500",
+"img": "mac/img/1045109878.jpg"
+},
+{
+"productId": "1045108966",
+"url": "https://www.depop.com/products/shopella6ose-black-mock-neck-knit-sweater-3bc8/",
+"title": "Black mock neck knit sweater",
+"colour": "Black",
+"size": "One size",
+"posted_at": "2026-12-15T00:06:57-0500",
+"img": "mac/img/1045108966.jpg"
+},
+{
+"productId": "1045108001",
+"url": "https://www.depop.com/products/suopellarose-black-loose-hooded-button-windbreaker-a8ed/",
+"title": "Black loose hooded button windbreaker coat",
+"colour": "Black",
+"size": "M",
+"posted_at": "2026-12-15T00:06:05-0500",
+"img": "mac/img/1045108001.jpg"
+},
+{
+"productId": "1045106249",
+"url": "https://www.depop.com/products/shopellarhse-green-long-hooded-loose-trench-96f0/",
+"title": "Green long hooded loose trench coat",
+"colour": "Green",
+"size": "M",
+"posted_at": "2026-12-15T00:04:18-0500",
+"img": "mac/img/1045106249.jpg"
+},
+{
+"productId": "1045105217",
+"url": "https://www.depop.com/products/shopelldrose-black-double-breasted-belted-mid-a1eb/",
+"title": "Black double breasted belted mid length wool coat",
+"colour": "Black",
+"size": "M",
+"posted_at": "2026-12-15T00:03:23-0500",
+"img": "mac/img/1045105217.jpg"
+},
 {
 "productId": "1045102384",
 "url": "https://www.depop.com/products/shopellarobe-white-turtleneck-knit-sweater-brand-4fbf/",
