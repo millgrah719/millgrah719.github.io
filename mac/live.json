@@ -1,7 +1,34 @@
 {
-"updated": "2026-12-14T23:36:43-0500",
-"count": 925,
+"updated": "2026-12-14T23:41:58-0500",
+"count": 928,
 "items": [
+{
+"productId": "1045081535",
+"url": "https://www.depop.com/products/shopellar7se-brick-red-crew-neck-knit-6a50/",
+"title": "Brick red crew neck knit sweater",
+"colour": "Red",
+"size": "One size",
+"posted_at": "2026-12-14T23:41:01-0500",
+"img": "mac/img/1045081535.jpg"
+},
+{
+"productId": "1045080388",
+"url": "https://www.depop.com/products/shope3larose-apricot-mock-neck-knit-sweater-cbf2/",
+"title": "Apricot mock neck knit sweater",
+"colour": "Cream",
+"size": "One size",
+"posted_at": "2026-12-14T23:40:06-0500",
+"img": "mac/img/1045080388.jpg"
+},
+{
+"productId": "1045078836",
+"url": "https://www.depop.com/products/shopellarzse-beige-half-high-collar-knit-65f7/",
+"title": "Beige half high collar knit sweater",
+"colour": "Cream",
+"size": "One size",
+"posted_at": "2026-12-14T23:38:29-0500",
+"img": "mac/img/1045078836.jpg"
+},
 {
 "productId": "1045072261",
 "url": "https://www.depop.com/products/shopejlarose-grey-batwing-sleeve-tee-brand-56dd/",
