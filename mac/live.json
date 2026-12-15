@@ -1,7 +1,25 @@
 {
-"updated": "2026-12-14T23:10:18-0500",
-"count": 912,
+"updated": "2026-12-14T23:15:34-0500",
+"count": 914,
 "items": [
+{
+"productId": "1045051696",
+"url": "https://www.depop.com/products/shope4larose-black-cropped-bolero-shrug-cardigan-eee2/",
+"title": "Black cropped bolero shrug cardigan",
+"colour": "Black",
+"size": "M",
+"posted_at": "2026-12-14T23:14:54-0500",
+"img": "mac/img/1045051696.jpg"
+},
+{
+"productId": "1045049211",
+"url": "https://www.depop.com/products/shopealarose-blue-crew-neck-knit-sweater-2592/",
+"title": "Blue crew neck knit sweater",
+"colour": "Blue",
+"size": "One size",
+"posted_at": "2026-12-14T23:12:56-0500",
+"img": "mac/img/1045049211.jpg"
+},
 {
 "productId": "1045043979",
 "url": "https://www.depop.com/products/shopeldarose-black-satin-lapel-button-blouse-7a2a/",
