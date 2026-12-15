@@ -1,7 +1,43 @@
 {
-"updated": "2026-12-14T20:53:11-0500",
-"count": 817,
+"updated": "2026-12-14T20:58:27-0500",
+"count": 821,
 "items": [
+{
+"productId": "1044846907",
+"url": "https://www.depop.com/products/shopel4arose-blue-half-neck-knit-sweater-brand-d196/",
+"title": "Blue Half-Neck Knit Sweater",
+"colour": "Blue",
+"size": "M",
+"posted_at": "2026-12-14T20:57:43-0500",
+"img": "mac/img/1044846907.jpg"
+},
+{
+"productId": "1044845091",
+"url": "https://www.depop.com/products/shopellamose-black-ribbed-merino-wool-turtleneck-ad7b/",
+"title": "Black Ribbed Merino Wool Turtleneck Sweater",
+"colour": "Black",
+"size": "M",
+"posted_at": "2026-12-14T20:56:39-0500",
+"img": "mac/img/1044845091.jpg"
+},
+{
+"productId": "1044843641",
+"url": "https://www.depop.com/products/shopellarosq-khaki-zip-stand-collar-puffer-1417/",
+"title": "Khaki zip stand collar puffer vest",
+"colour": "Khaki",
+"size": "M",
+"posted_at": "2026-12-14T20:55:45-0500",
+"img": "mac/img/1044843641.jpg"
+},
+{
+"productId": "1044840728",
+"url": "https://www.depop.com/products/shoyellarose-green-pleated-satin-long-skirt-519d/",
+"title": "Green pleated satin long skirt",
+"colour": "Green",
+"size": "M",
+"posted_at": "2026-12-14T20:54:01-0500",
+"img": "mac/img/1044840728.jpg"
+},
 {
 "productId": "1044839196",
 "url": "https://www.depop.com/products/shobellarose-khaki-cotton-linen-drawstring-crinkle-78df/",
