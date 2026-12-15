@@ -1,7 +1,43 @@
 {
-"updated": "2026-12-14T22:17:35-0500",
-"count": 882,
+"updated": "2026-12-14T22:22:51-0500",
+"count": 886,
 "items": [
+{
+"productId": "1044978167",
+"url": "https://www.depop.com/products/shapellarose-black-cropped-high-waist-capri-0916/",
+"title": "Black cropped high waist capri pants",
+"colour": "Black",
+"size": "M",
+"posted_at": "2026-12-14T22:20:56-0500",
+"img": "mac/img/1044978167.jpg"
+},
+{
+"productId": "1044976731",
+"url": "https://www.depop.com/products/s1opellarose-dark-grey-modal-crew-neck-603c/",
+"title": "Dark Grey Modal Crew Neck Long Sleeve Tee",
+"colour": "Grey",
+"size": "M",
+"posted_at": "2026-12-14T22:20:01-0500",
+"img": "mac/img/1044976731.jpg"
+},
+{
+"productId": "1044975394",
+"url": "https://www.depop.com/products/shopellaro0e-pink-ribbed-knit-crewneck-top-8fb5/",
+"title": "Pink ribbed knit crewneck top",
+"colour": "Pink",
+"size": "One size",
+"posted_at": "2026-12-14T22:19:08-0500",
+"img": "mac/img/1044975394.jpg"
+},
+{
+"productId": "1044973957",
+"url": "https://www.depop.com/products/shopellqrose-cream-drawstring-ankle-harem-pants-38b6/",
+"title": "Cream drawstring ankle harem pants",
+"colour": "Cream",
+"size": "M",
+"posted_at": "2026-12-14T22:18:09-0500",
+"img": "mac/img/1044973957.jpg"
+},
 {
 "productId": "1044971958",
 "url": "https://www.depop.com/products/snopellarose-green-womens-oversized-crew-neck-418a/",
