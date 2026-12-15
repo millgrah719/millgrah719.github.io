@@ -1,7 +1,52 @@
 {
-"updated": "2026-12-14T21:19:31-0500",
-"count": 841,
+"updated": "2026-12-14T21:24:48-0500",
+"count": 846,
 "items": [
+{
+"productId": "1044889481",
+"url": "https://www.depop.com/products/shopellgrose-green-ribbed-crew-neck-knit-0889/",
+"title": "Green ribbed crew neck knit maxi dress with side slit",
+"colour": "Green",
+"size": "M",
+"posted_at": "2026-12-14T21:23:54-0500",
+"img": "mac/img/1044889481.jpg"
+},
+{
+"productId": "1044887794",
+"url": "https://www.depop.com/products/shwpellarose-light-yellow-button-knit-cardigan-3351/",
+"title": "Light yellow button knit cardigan",
+"colour": "Yellow",
+"size": "One size",
+"posted_at": "2026-12-14T21:22:51-0500",
+"img": "mac/img/1044887794.jpg"
+},
+{
+"productId": "1044886348",
+"url": "https://www.depop.com/products/shopellanose-blue-hooded-zip-fleece-jacket-994a/",
+"title": "Blue hooded zip fleece jacket",
+"colour": "Blue",
+"size": "M",
+"posted_at": "2026-12-14T21:21:58-0500",
+"img": "mac/img/1044886348.jpg"
+},
+{
+"productId": "1044885008",
+"url": "https://www.depop.com/products/shopellaroee-grey-short-sleeve-polo-shirt-88a0/",
+"title": "Grey short sleeve polo shirt",
+"colour": "Grey",
+"size": "M",
+"posted_at": "2026-12-14T21:21:06-0500",
+"img": "mac/img/1044885008.jpg"
+},
+{
+"productId": "1044882760",
+"url": "https://www.depop.com/products/shopellarosg-camel-merino-mock-neck-textured-6c21/",
+"title": "Camel Merino Mock Neck Textured Knit Sweater",
+"colour": "Tan",
+"size": "M",
+"posted_at": "2026-12-14T21:19:39-0500",
+"img": "mac/img/1044882760.jpg"
+},
 {
 "productId": "1044881256",
 "url": "https://www.depop.com/products/shop8llarose-coffee-ribbed-knit-crewneck-top-7264/",
