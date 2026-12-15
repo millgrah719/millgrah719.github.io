@@ -1,7 +1,25 @@
 {
-"updated": "2026-12-15T17:07:40-0500",
-"count": 1293,
+"updated": "2026-12-15T17:12:52-0500",
+"count": 1295,
 "items": [
+{
+"productId": "1045999439",
+"url": "https://www.depop.com/products/shopellaroze-navy-high-waist-belted-wide-1543/",
+"title": "Navy high waist belted wide leg pants",
+"colour": "Navy",
+"size": "M",
+"posted_at": "2026-12-15T17:12:04-0500",
+"img": "mac/img/1045999439.jpg"
+},
+{
+"productId": "1045997230",
+"url": "https://www.depop.com/products/shopellzrose-white-pleated-ruffle-sleeve-blouse-bf36/",
+"title": "White pleated ruffle sleeve blouse",
+"colour": "White",
+"size": "M",
+"posted_at": "2026-12-15T17:10:30-0500",
+"img": "mac/img/1045997230.jpg"
+},
 {
 "productId": "1045985630",
 "url": "https://www.depop.com/products/shopellbrose-brown-quarter-zip-pullover-sweatshirt-44cf/",
