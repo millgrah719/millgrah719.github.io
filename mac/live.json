@@ -1,7 +1,43 @@
 {
-"updated": "2026-12-15T16:46:37-0500",
-"count": 1284,
+"updated": "2026-12-15T16:51:54-0500",
+"count": 1288,
 "items": [
+{
+"productId": "1045966510",
+"url": "https://www.depop.com/products/shopellar4se-brown-wide-leg-pocket-harem-f1c7/",
+"title": "Brown wide leg pocket harem pants",
+"colour": "Brown",
+"size": "M",
+"posted_at": "2026-12-15T16:50:09-0500",
+"img": "mac/img/1045966510.jpg"
+},
+{
+"productId": "1045965088",
+"url": "https://www.depop.com/products/shopellarose-blue-drawstring-wide-leg-cropped-b563/",
+"title": "Blue drawstring wide leg cropped pants",
+"colour": "Blue",
+"size": "M",
+"posted_at": "2026-12-15T16:49:15-0500",
+"img": "mac/img/1045965088.jpg"
+},
+{
+"productId": "1045963650",
+"url": "https://www.depop.com/products/sfopellarose-burgundy-cropped-faux-leather-moto-959b/",
+"title": "Burgundy cropped faux leather moto jacket",
+"colour": "Burgundy",
+"size": "M",
+"posted_at": "2026-12-15T16:48:20-0500",
+"img": "mac/img/1045963650.jpg"
+},
+{
+"productId": "1045961833",
+"url": "https://www.depop.com/products/snopellarose-green-linen-baggy-wide-leg-e9de/",
+"title": "Green linen baggy wide leg pants",
+"colour": "Green",
+"size": "One size",
+"posted_at": "2026-12-15T16:47:12-0500",
+"img": "mac/img/1045961833.jpg"
+},
 {
 "productId": "1045957587",
 "url": "https://www.depop.com/products/shopellasose-blue-twist-hem-waffle-knit-b9a2/",
