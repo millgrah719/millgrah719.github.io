@@ -1,7 +1,25 @@
 {
-"updated": "2026-12-14T22:22:51-0500",
-"count": 886,
+"updated": "2026-12-14T22:28:06-0500",
+"count": 888,
 "items": [
+{
+"productId": "1044983116",
+"url": "https://www.depop.com/products/shopellaroxe-womens-brown-satin-midi-slip-98cf/",
+"title": "Women's Brown Satin Midi Slip Skirt",
+"colour": "Brown",
+"size": "M",
+"posted_at": "2026-12-14T22:24:23-0500",
+"img": "mac/img/1044983116.jpg"
+},
+{
+"productId": "1044981759",
+"url": "https://www.depop.com/products/shopelrarose-navy-linen-wide-leg-trousers-2fbf/",
+"title": "Navy linen wide leg trousers",
+"colour": "Navy",
+"size": "M",
+"posted_at": "2026-12-14T22:23:26-0500",
+"img": "mac/img/1044981759.jpg"
+},
 {
 "productId": "1044978167",
 "url": "https://www.depop.com/products/shapellarose-black-cropped-high-waist-capri-0916/",
