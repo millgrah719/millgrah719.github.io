@@ -1,7 +1,34 @@
 {
-"updated": "2026-12-15T03:45:17-0500",
-"count": 1029,
+"updated": "2026-12-15T03:50:42-0500",
+"count": 1032,
 "items": [
+{
+"productId": "1045235582",
+"url": "https://www.depop.com/products/shopelparose-green-high-waist-cotton-linen-5ea8/",
+"title": "Green high waist cotton linen Bermuda shorts",
+"colour": "Green",
+"size": "M",
+"posted_at": "2026-12-15T03:50:04-0500",
+"img": "mac/img/1045235582.jpg"
+},
+{
+"productId": "1045235239",
+"url": "https://www.depop.com/products/sh3pellarose-army-green-cotton-linen-drawstring-b303/",
+"title": "Army Green cotton linen drawstring harem pants",
+"colour": "Green",
+"size": "M",
+"posted_at": "2026-12-15T03:49:03-0500",
+"img": "mac/img/1045235239.jpg"
+},
+{
+"productId": "1045234900",
+"url": "https://www.depop.com/products/shoperlarose-black-cotton-linen-elastic-waist-fdbc/",
+"title": "Black cotton linen elastic waist straight leg pants",
+"colour": "Black",
+"size": "M",
+"posted_at": "2026-12-15T03:47:56-0500",
+"img": "mac/img/1045234900.jpg"
+},
 {
 "productId": "1045231688",
 "url": "https://www.depop.com/products/shopellarode-green-high-waist-cargo-straight-25c9/",
