@@ -1,7 +1,25 @@
 {
-"updated": "2026-12-15T02:52:15-0500",
-"count": 1017,
+"updated": "2026-12-15T02:57:32-0500",
+"count": 1019,
 "items": [
+{
+"productId": "1045218180",
+"url": "https://www.depop.com/products/sh8pellarose-grey-solid-color-mid-length-dd23/",
+"title": "Grey solid color mid length wool coat",
+"colour": "Grey",
+"size": "M",
+"posted_at": "2026-12-15T02:57:08-0500",
+"img": "mac/img/1045218180.jpg"
+},
+{
+"productId": "1045217381",
+"url": "https://www.depop.com/products/shopelrarose-green-ribbed-turtleneck-split-hem-4b09/",
+"title": "Green ribbed turtleneck split hem sweater",
+"colour": "Green",
+"size": "M",
+"posted_at": "2026-12-15T02:54:47-0500",
+"img": "mac/img/1045217381.jpg"
+},
 {
 "productId": "1045215608",
 "url": "https://www.depop.com/products/shop8llarose-green-faux-fur-hooded-parka-37a4/",
