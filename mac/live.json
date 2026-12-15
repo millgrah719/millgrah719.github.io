@@ -1,7 +1,34 @@
 {
-"updated": "2026-12-15T16:04:35-0500",
-"count": 1267,
+"updated": "2026-12-15T16:09:50-0500",
+"count": 1270,
 "items": [
+{
+"productId": "1045902315",
+"url": "https://www.depop.com/products/shopjllarose-burgundy-linen-drawstring-capri-pants-e617/",
+"title": "Burgundy linen drawstring capri pants",
+"colour": "Burgundy",
+"size": "M",
+"posted_at": "2026-12-15T16:07:32-0500",
+"img": "mac/img/1045902315.jpg"
+},
+{
+"productId": "1045900217",
+"url": "https://www.depop.com/products/shopellakose-dark-gray-pleated-wide-leg-192e/",
+"title": "Dark gray pleated wide leg trousers",
+"colour": "Grey",
+"size": "M",
+"posted_at": "2026-12-15T16:06:19-0500",
+"img": "mac/img/1045900217.jpg"
+},
+{
+"productId": "1045898674",
+"url": "https://www.depop.com/products/sho9ellarose-green-asymmetric-hem-wide-leg-4372/",
+"title": "Green asymmetric hem wide leg culottes",
+"colour": "Green",
+"size": "M",
+"posted_at": "2026-12-15T16:05:06-0500",
+"img": "mac/img/1045898674.jpg"
+},
 {
 "productId": "1045896954",
 "url": "https://www.depop.com/products/shopellhrose-green-loose-pocket-long-sleeve-6747/",
