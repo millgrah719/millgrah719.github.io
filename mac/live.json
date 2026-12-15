@@ -1,7 +1,25 @@
 {
-"updated": "2026-12-15T02:20:26-0500",
-"count": 1008,
+"updated": "2026-12-15T02:25:42-0500",
+"count": 1010,
 "items": [
+{
+"productId": "1045205412",
+"url": "https://www.depop.com/products/sho7ellarose-cream-high-waist-pleated-wide-f87e/",
+"title": "Cream high waist pleated wide leg pants with tie belt",
+"colour": "Cream",
+"size": "M",
+"posted_at": "2026-12-15T02:25:23-0500",
+"img": "mac/img/1045205412.jpg"
+},
+{
+"productId": "1045204450",
+"url": "https://www.depop.com/products/shopellar4se-camel-fleece-pullover-tunic-with-75aa/",
+"title": "Camel fleece pullover tunic with pockets",
+"colour": "Tan",
+"size": "M",
+"posted_at": "2026-12-15T02:23:08-0500",
+"img": "mac/img/1045204450.jpg"
+},
 {
 "productId": "1045201900",
 "url": "https://www.depop.com/products/sho6ellarose-brown-drawstring-cargo-shorts-brand-110a/",
