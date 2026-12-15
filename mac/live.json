@@ -1,7 +1,52 @@
 {
-"updated": "2026-12-15T13:32:36-0500",
-"count": 1147,
+"updated": "2026-12-15T13:37:49-0500",
+"count": 1152,
 "items": [
+{
+"productId": "1045674366",
+"url": "https://www.depop.com/products/shopelwarose-beige-ribbed-long-sleeve-pocket-2415/",
+"title": "Beige ribbed long sleeve pocket sweater dress",
+"colour": "Cream",
+"size": "M",
+"posted_at": "2026-12-15T13:36:45-0500",
+"img": "mac/img/1045674366.jpg"
+},
+{
+"productId": "1045673052",
+"url": "https://www.depop.com/products/sho5ellarose-black-textured-faux-fur-lapel-c7c1/",
+"title": "Black textured faux fur lapel coat",
+"colour": "Black",
+"size": "M",
+"posted_at": "2026-12-15T13:35:48-0500",
+"img": "mac/img/1045673052.jpg"
+},
+{
+"productId": "1045671817",
+"url": "https://www.depop.com/products/shopellarooe-green-solid-color-lapel-corduroy-49d5/",
+"title": "Green solid color lapel corduroy oversized button up jacket",
+"colour": "Green",
+"size": "M",
+"posted_at": "2026-12-15T13:34:56-0500",
+"img": "mac/img/1045671817.jpg"
+},
+{
+"productId": "1045670550",
+"url": "https://www.depop.com/products/shope1larose-beige-ribbed-cap-sleeve-loose-7d0a/",
+"title": "Beige ribbed cap sleeve loose tee",
+"colour": "Cream",
+"size": "M",
+"posted_at": "2026-12-15T13:34:04-0500",
+"img": "mac/img/1045670550.jpg"
+},
+{
+"productId": "1045669306",
+"url": "https://www.depop.com/products/shopedlarose-black-barrel-leg-loose-wide-50e7/",
+"title": "Black barrel leg loose wide leg jeans",
+"colour": "Black",
+"size": "M",
+"posted_at": "2026-12-15T13:33:10-0500",
+"img": "mac/img/1045669306.jpg"
+},
 {
 "productId": "1045667989",
 "url": "https://www.depop.com/products/shopetlarose-beige-high-waist-straight-leg-07aa/",
