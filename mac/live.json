@@ -1,7 +1,43 @@
 {
-"updated": "2026-12-15T13:21:56-0500",
-"count": 1137,
+"updated": "2026-12-15T13:27:16-0500",
+"count": 1141,
 "items": [
+{
+"productId": "1045660252",
+"url": "https://www.depop.com/products/shocellarose-blue-retro-wide-leg-washed-f063/",
+"title": "Blue retro wide leg washed jeans",
+"colour": "Blue",
+"size": "M",
+"posted_at": "2026-12-15T13:27:00-0500",
+"img": "mac/img/1045660252.jpg"
+},
+{
+"productId": "1045658891",
+"url": "https://www.depop.com/products/shopelfarose-apricot-pleated-wide-leg-pants-6fd5/",
+"title": "Apricot pleated wide leg pants",
+"colour": "Cream",
+"size": "M",
+"posted_at": "2026-12-15T13:25:59-0500",
+"img": "mac/img/1045658891.jpg"
+},
+{
+"productId": "1045657555",
+"url": "https://www.depop.com/products/stopellarose-blue-half-zip-short-sleeve-c797/",
+"title": "Blue half zip short sleeve polo top",
+"colour": "Blue",
+"size": "M",
+"posted_at": "2026-12-15T13:25:04-0500",
+"img": "mac/img/1045657555.jpg"
+},
+{
+"productId": "1045655594",
+"url": "https://www.depop.com/products/shopelfarose-grey-washed-wide-leg-cargo-f744/",
+"title": "Grey washed wide leg cargo pants",
+"colour": "Grey",
+"size": "M",
+"posted_at": "2026-12-15T13:23:37-0500",
+"img": "mac/img/1045655594.jpg"
+},
 {
 "productId": "1045589026",
 "url": "https://www.depop.com/products/shopeblarose-camel-round-neck-loose-cotton-2301/",
