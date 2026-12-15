@@ -1,7 +1,43 @@
 {
-"updated": "2026-12-15T00:55:38-0500",
-"count": 963,
+"updated": "2026-12-15T01:00:55-0500",
+"count": 967,
 "items": [
+{
+"productId": "1045156048",
+"url": "https://www.depop.com/products/shopellarosr-grey-belted-double-breasted-wool-0ab1/",
+"title": "Grey belted double breasted wool blend coat",
+"colour": "Grey",
+"size": "M",
+"posted_at": "2026-12-15T01:00:20-0500",
+"img": "mac/img/1045156048.jpg"
+},
+{
+"productId": "1045154907",
+"url": "https://www.depop.com/products/shopellaryse-navy-double-breasted-belted-mid-a4d7/",
+"title": "Navy double breasted belted mid length trench coat",
+"colour": "Navy",
+"size": "M",
+"posted_at": "2026-12-15T00:58:41-0500",
+"img": "mac/img/1045154907.jpg"
+},
+{
+"productId": "1045154112",
+"url": "https://www.depop.com/products/shopeljarose-khaki-high-waist-wide-leg-a5db/",
+"title": "Khaki high waist wide leg trousers",
+"colour": "Khaki",
+"size": "M",
+"posted_at": "2026-12-15T00:57:39-0500",
+"img": "mac/img/1045154112.jpg"
+},
+{
+"productId": "1045153287",
+"url": "https://www.depop.com/products/shopellarvse-beige-oversized-longline-zip-up-547d/",
+"title": "Beige oversized longline zip up hoodie",
+"colour": "Cream",
+"size": "M",
+"posted_at": "2026-12-15T00:56:26-0500",
+"img": "mac/img/1045153287.jpg"
+},
 {
 "productId": "1045138984",
 "url": "https://www.depop.com/products/shopellurose-green-pleated-square-neck-tee-4223/",
