@@ -1,7 +1,43 @@
 {
-"updated": "2026-12-15T14:04:03-0500",
-"count": 1178,
+"updated": "2026-12-15T14:09:17-0500",
+"count": 1182,
 "items": [
+{
+"productId": "1045720212",
+"url": "https://www.depop.com/products/shoqellarose-green-oversized-corduroy-button-shirt-7e1e/",
+"title": "Green oversized corduroy button shirt jacket",
+"colour": "Green",
+"size": "M",
+"posted_at": "2026-12-15T14:08:51-0500",
+"img": "mac/img/1045720212.jpg"
+},
+{
+"productId": "1045718886",
+"url": "https://www.depop.com/products/shopellarhse-light-blue-loose-wide-leg-cba5/",
+"title": "Light Blue loose wide leg straight jeans",
+"colour": "Blue",
+"size": "M",
+"posted_at": "2026-12-15T14:07:59-0500",
+"img": "mac/img/1045718886.jpg"
+},
+{
+"productId": "1045717403",
+"url": "https://www.depop.com/products/shope0larose-blue-high-waist-retro-flared-5edb/",
+"title": "Blue high waist retro flared jeans",
+"colour": "Blue",
+"size": "M",
+"posted_at": "2026-12-15T14:06:58-0500",
+"img": "mac/img/1045717403.jpg"
+},
+{
+"productId": "1045714779",
+"url": "https://www.depop.com/products/shopellxrose-blue-high-waist-pleated-wide-f0b7/",
+"title": "Blue high waist pleated wide leg jeans",
+"colour": "Blue",
+"size": "M",
+"posted_at": "2026-12-15T14:05:11-0500",
+"img": "mac/img/1045714779.jpg"
+},
 {
 "productId": "1045712660",
 "url": "https://www.depop.com/products/showellarose-light-blue-lyocell-high-waist-d7a4/",
