@@ -1,7 +1,43 @@
 {
-"updated": "2026-12-15T01:00:55-0500",
-"count": 967,
+"updated": "2026-12-15T01:06:10-0500",
+"count": 971,
 "items": [
+{
+"productId": "1045159883",
+"url": "https://www.depop.com/products/shopellaeose-green-lightweight-hooded-puffer-jacket-720c/",
+"title": "Green lightweight hooded puffer jacket",
+"colour": "Green",
+"size": "M",
+"posted_at": "2026-12-15T01:05:06-0500",
+"img": "mac/img/1045159883.jpg"
+},
+{
+"productId": "1045159066",
+"url": "https://www.depop.com/products/shopellauose-beige-corduroy-stand-collar-button-e64e/",
+"title": "Beige corduroy stand collar button jacket",
+"colour": "Cream",
+"size": "One size",
+"posted_at": "2026-12-15T01:04:05-0500",
+"img": "mac/img/1045159066.jpg"
+},
+{
+"productId": "1045157651",
+"url": "https://www.depop.com/products/shopell2rose-grey-mid-length-hooded-padded-cf01/",
+"title": "Grey mid length hooded padded coat",
+"colour": "Grey",
+"size": "M",
+"posted_at": "2026-12-15T01:02:13-0500",
+"img": "mac/img/1045157651.jpg"
+},
+{
+"productId": "1045156884",
+"url": "https://www.depop.com/products/shopellalose-black-high-waist-cuffed-wide-15dc/",
+"title": "Black high waist cuffed wide leg shorts",
+"colour": "Black",
+"size": "M",
+"posted_at": "2026-12-15T01:01:20-0500",
+"img": "mac/img/1045156884.jpg"
+},
 {
 "productId": "1045156048",
 "url": "https://www.depop.com/products/shopellarosr-grey-belted-double-breasted-wool-0ab1/",
