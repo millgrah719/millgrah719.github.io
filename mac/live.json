@@ -1,7 +1,25 @@
 {
-"updated": "2026-12-15T03:34:42-0500",
-"count": 1027,
+"updated": "2026-12-15T03:40:01-0500",
+"count": 1029,
 "items": [
+{
+"productId": "1045231688",
+"url": "https://www.depop.com/products/shopellarode-green-high-waist-cargo-straight-25c9/",
+"title": "Green high waist cargo straight leg jeans",
+"colour": "Green",
+"size": "M",
+"posted_at": "2026-12-15T03:36:25-0500",
+"img": "mac/img/1045231688.jpg"
+},
+{
+"productId": "1045231386",
+"url": "https://www.depop.com/products/shopelladose-blue-fluffy-fleece-lapel-jacket-154a/",
+"title": "Blue fluffy fleece lapel jacket",
+"colour": "Blue",
+"size": "M",
+"posted_at": "2026-12-15T03:35:25-0500",
+"img": "mac/img/1045231386.jpg"
+},
 {
 "productId": "1045231076",
 "url": "https://www.depop.com/products/shopellurose-brown-oversized-corduroy-button-shirt-d75c/",
