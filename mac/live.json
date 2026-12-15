@@ -1,7 +1,43 @@
 {
-"updated": "2026-12-15T17:44:16-0500",
-"count": 1312,
+"updated": "2026-12-15T17:49:33-0500",
+"count": 1316,
 "items": [
+{
+"productId": "1046054153",
+"url": "https://www.depop.com/products/shopellaros5-burgundy-open-front-knit-cardigan-f01e/",
+"title": "Burgundy open front knit cardigan",
+"colour": "Burgundy",
+"size": "M",
+"posted_at": "2026-12-15T17:47:52-0500",
+"img": "mac/img/1046054153.jpg"
+},
+{
+"productId": "1046052811",
+"url": "https://www.depop.com/products/shopellarvse-black-pleated-sleeveless-maxi-dress-3c5a/",
+"title": "Black pleated sleeveless maxi dress",
+"colour": "Black",
+"size": "M",
+"posted_at": "2026-12-15T17:46:58-0500",
+"img": "mac/img/1046052811.jpg"
+},
+{
+"productId": "1046051355",
+"url": "https://www.depop.com/products/shopellaros1-beige-oversized-side-slit-sweatshirt-66b9/",
+"title": "Beige oversized side slit sweatshirt",
+"colour": "Cream",
+"size": "M",
+"posted_at": "2026-12-15T17:45:58-0500",
+"img": "mac/img/1046051355.jpg"
+},
+{
+"productId": "1046048961",
+"url": "https://www.depop.com/products/saopellarose-blue-pleated-round-neck-long-53f3/",
+"title": "Blue pleated round neck long sleeve top",
+"colour": "Blue",
+"size": "M",
+"posted_at": "2026-12-15T17:44:25-0500",
+"img": "mac/img/1046048961.jpg"
+},
 {
 "productId": "1046046866",
 "url": "https://www.depop.com/products/shopelcarose-black-open-front-ribbed-pocket-6596/",
