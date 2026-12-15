@@ -1,7 +1,43 @@
 {
-"updated": "2026-12-15T17:12:52-0500",
-"count": 1295,
+"updated": "2026-12-15T17:18:05-0500",
+"count": 1299,
 "items": [
+{
+"productId": "1046007740",
+"url": "https://www.depop.com/products/shopellgrose-black-drawstring-wide-leg-capri-edac/",
+"title": "Black drawstring wide leg capri pants",
+"colour": "Black",
+"size": "M",
+"posted_at": "2026-12-15T17:17:28-0500",
+"img": "mac/img/1046007740.jpg"
+},
+{
+"productId": "1046004259",
+"url": "https://www.depop.com/products/shopellagose-black-sherpa-fleece-zip-up-30e4/",
+"title": "Black sherpa fleece zip up hooded jacket",
+"colour": "Black",
+"size": "M",
+"posted_at": "2026-12-15T17:15:11-0500",
+"img": "mac/img/1046004259.jpg"
+},
+{
+"productId": "1046002243",
+"url": "https://www.depop.com/products/shop6llarose-green-casual-spaghetti-strap-tiered-2b97/",
+"title": "Green casual spaghetti strap tiered midi dress",
+"colour": "Green",
+"size": "M",
+"posted_at": "2026-12-15T17:13:47-0500",
+"img": "mac/img/1046002243.jpg"
+},
+{
+"productId": "1046000909",
+"url": "https://www.depop.com/products/shopellaroie-yellow-long-button-down-tunic-8d88/",
+"title": "Yellow long button down tunic shirt dress",
+"colour": "Yellow",
+"size": "M",
+"posted_at": "2026-12-15T17:12:56-0500",
+"img": "mac/img/1046000909.jpg"
+},
 {
 "productId": "1045999439",
 "url": "https://www.depop.com/products/shopellaroze-navy-high-waist-belted-wide-1543/",
