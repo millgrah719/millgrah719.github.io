@@ -1,7 +1,25 @@
 {
-"updated": "2026-12-15T16:25:39-0500",
-"count": 1274,
+"updated": "2026-12-15T16:30:53-0500",
+"count": 1276,
 "items": [
+{
+"productId": "1045932619",
+"url": "https://www.depop.com/products/shopellaroee-brown-mid-length-waterfall-trench-c08b/",
+"title": "Brown mid length waterfall trench coat",
+"colour": "Brown",
+"size": "M",
+"posted_at": "2026-12-15T16:28:03-0500",
+"img": "mac/img/1045932619.jpg"
+},
+{
+"productId": "1045929337",
+"url": "https://www.depop.com/products/shopella4ose-sage-green-ribbed-knit-pullover-033f/",
+"title": "Sage green ribbed knit pullover hoodie",
+"colour": "Green",
+"size": "M",
+"posted_at": "2026-12-15T16:25:47-0500",
+"img": "mac/img/1045929337.jpg"
+},
 {
 "productId": "1045920698",
 "url": "https://www.depop.com/products/shopellxrose-burgundy-short-zip-collared-wool-7206/",
