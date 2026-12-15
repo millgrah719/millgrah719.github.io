@@ -1,7 +1,43 @@
 {
-"updated": "2026-12-15T14:40:40-0500",
-"count": 1208,
+"updated": "2026-12-15T14:45:50-0500",
+"count": 1212,
 "items": [
+{
+"productId": "1045773506",
+"url": "https://www.depop.com/products/shppellarose-blue-button-neck-pullover-hoodie-629d/",
+"title": "Blue button neck pullover hoodie",
+"colour": "Blue",
+"size": "M",
+"posted_at": "2026-12-15T14:44:44-0500",
+"img": "mac/img/1045773506.jpg"
+},
+{
+"productId": "1045771876",
+"url": "https://www.depop.com/products/shopelgarose-burgundy-oversized-fleece-pullover-hoodie-c189/",
+"title": "Burgundy oversized fleece pullover hoodie",
+"colour": "Burgundy",
+"size": "M",
+"posted_at": "2026-12-15T14:43:33-0500",
+"img": "mac/img/1045771876.jpg"
+},
+{
+"productId": "1045769718",
+"url": "https://www.depop.com/products/scopellarose-blue-sleeveless-denim-maxi-dress-4a06/",
+"title": "Blue sleeveless denim maxi dress",
+"colour": "Blue",
+"size": "M",
+"posted_at": "2026-12-15T14:42:14-0500",
+"img": "mac/img/1045769718.jpg"
+},
+{
+"productId": "1045768170",
+"url": "https://www.depop.com/products/shopellarase-cream-textured-cap-sleeve-crew-d62b/",
+"title": "Cream textured cap sleeve crew neck top",
+"colour": "Cream",
+"size": "M",
+"posted_at": "2026-12-15T14:41:13-0500",
+"img": "mac/img/1045768170.jpg"
+},
 {
 "productId": "1045766491",
 "url": "https://www.depop.com/products/shopel9arose-brown-oversized-button-up-shirt-eaa7/",
