@@ -1,7 +1,25 @@
 {
-"updated": "2026-12-15T03:02:56-0500",
-"count": 1020,
+"updated": "2026-12-15T03:08:15-0500",
+"count": 1022,
 "items": [
+{
+"productId": "1045221720",
+"url": "https://www.depop.com/products/shopellarqse-black-corduroy-high-waist-a-line-5e9c/",
+"title": "Black corduroy high waist A-line midi skirt",
+"colour": "Black",
+"size": "M",
+"posted_at": "2026-12-15T03:06:14-0500",
+"img": "mac/img/1045221720.jpg"
+},
+{
+"productId": "1045220951",
+"url": "https://www.depop.com/products/smopellarose-pink-hooded-button-up-teddy-af6e/",
+"title": "Pink hooded button up teddy coat",
+"colour": "Pink",
+"size": "M",
+"posted_at": "2026-12-15T03:04:19-0500",
+"img": "mac/img/1045220951.jpg"
+},
 {
 "productId": "1045220371",
 "url": "https://www.depop.com/products/sropellarose-blue-high-waist-wide-leg-2ede/",
