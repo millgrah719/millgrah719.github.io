@@ -1,7 +1,43 @@
 {
-"updated": "2026-12-15T15:59:20-0500",
-"count": 1263,
+"updated": "2026-12-15T16:04:35-0500",
+"count": 1267,
 "items": [
+{
+"productId": "1045896954",
+"url": "https://www.depop.com/products/shopellhrose-green-loose-pocket-long-sleeve-6747/",
+"title": "Green loose pocket long sleeve maxi dress",
+"colour": "Green",
+"size": "M",
+"posted_at": "2026-12-15T16:03:59-0500",
+"img": "mac/img/1045896954.jpg"
+},
+{
+"productId": "1045895092",
+"url": "https://www.depop.com/products/shopellaqose-brown-drawstring-cargo-capri-pants-e053/",
+"title": "Brown drawstring cargo capri pants",
+"colour": "Brown",
+"size": "M",
+"posted_at": "2026-12-15T16:02:50-0500",
+"img": "mac/img/1045895092.jpg"
+},
+{
+"productId": "1045892932",
+"url": "https://www.depop.com/products/shopellerose-black-pleated-round-neck-long-76ca/",
+"title": "Black pleated round neck long sleeve top",
+"colour": "Black",
+"size": "M",
+"posted_at": "2026-12-15T16:01:17-0500",
+"img": "mac/img/1045892932.jpg"
+},
+{
+"productId": "1045891617",
+"url": "https://www.depop.com/products/shopellaeose-beige-open-front-ribbed-pocket-6e50/",
+"title": "Beige open front ribbed pocket cardigan",
+"colour": "Cream",
+"size": "M",
+"posted_at": "2026-12-15T16:00:22-0500",
+"img": "mac/img/1045891617.jpg"
+},
 {
 "productId": "1045889515",
 "url": "https://www.depop.com/products/shopellaros1-black-ruffle-sleeve-tiered-midi-9ad0/",
