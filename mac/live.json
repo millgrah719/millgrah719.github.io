@@ -1,7 +1,61 @@
 {
-"updated": "2026-12-15T13:58:48-0500",
-"count": 1172,
+"updated": "2026-12-15T14:04:03-0500",
+"count": 1178,
 "items": [
+{
+"productId": "1045712660",
+"url": "https://www.depop.com/products/showellarose-light-blue-lyocell-high-waist-d7a4/",
+"title": "Light Blue lyocell high waist wide leg jeans",
+"colour": "Blue",
+"size": "M",
+"posted_at": "2026-12-15T14:03:49-0500",
+"img": "mac/img/1045712660.jpg"
+},
+{
+"productId": "1045711271",
+"url": "https://www.depop.com/products/sjopellarose-blue-casual-spaghetti-strap-tiered-684e/",
+"title": "Blue casual spaghetti strap tiered midi dress",
+"colour": "Blue",
+"size": "M",
+"posted_at": "2026-12-15T14:02:46-0500",
+"img": "mac/img/1045711271.jpg"
+},
+{
+"productId": "1045709974",
+"url": "https://www.depop.com/products/shopeklarose-green-long-button-down-tunic-e9b3/",
+"title": "Green long button down tunic shirt dress",
+"colour": "Green",
+"size": "M",
+"posted_at": "2026-12-15T14:01:55-0500",
+"img": "mac/img/1045709974.jpg"
+},
+{
+"productId": "1045708765",
+"url": "https://www.depop.com/products/shopmllarose-brown-high-waist-belted-wide-c9be/",
+"title": "Brown high waist belted wide leg pants",
+"colour": "Brown",
+"size": "M",
+"posted_at": "2026-12-15T14:01:03-0500",
+"img": "mac/img/1045708765.jpg"
+},
+{
+"productId": "1045706986",
+"url": "https://www.depop.com/products/shopellar3se-black-wide-leg-drawstring-sweatpants-fb9d/",
+"title": "Black wide leg drawstring sweatpants",
+"colour": "Black",
+"size": "M",
+"posted_at": "2026-12-15T13:59:58-0500",
+"img": "mac/img/1045706986.jpg"
+},
+{
+"productId": "1045705780",
+"url": "https://www.depop.com/products/shoxellarose-blue-pleated-denim-wide-leg-0379/",
+"title": "Blue pleated denim wide leg shorts",
+"colour": "Blue",
+"size": "M",
+"posted_at": "2026-12-15T13:59:06-0500",
+"img": "mac/img/1045705780.jpg"
+},
 {
 "productId": "1045704248",
 "url": "https://www.depop.com/products/shop6llarose-orange-tiered-wide-leg-trousers-76c4/",
