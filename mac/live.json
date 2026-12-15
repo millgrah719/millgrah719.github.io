@@ -1,7 +1,43 @@
 {
-"updated": "2026-12-15T14:45:50-0500",
-"count": 1212,
+"updated": "2026-12-15T14:51:07-0500",
+"count": 1216,
 "items": [
+{
+"productId": "1045781527",
+"url": "https://www.depop.com/products/shope1larose-brown-linen-baggy-wide-leg-1a9b/",
+"title": "Brown linen baggy wide leg pants",
+"colour": "Brown",
+"size": "One size",
+"posted_at": "2026-12-15T14:49:46-0500",
+"img": "mac/img/1045781527.jpg"
+},
+{
+"productId": "1045779925",
+"url": "https://www.depop.com/products/shcpellarose-black-twist-hem-waffle-knit-b0b1/",
+"title": "Black twist hem waffle knit short sleeve top",
+"colour": "Black",
+"size": "M",
+"posted_at": "2026-12-15T14:48:54-0500",
+"img": "mac/img/1045779925.jpg"
+},
+{
+"productId": "1045776913",
+"url": "https://www.depop.com/products/shoaellarose-cream-summer-wide-leg-parachute-3bdf/",
+"title": "Cream summer wide leg parachute pants with pockets",
+"colour": "Cream",
+"size": "M",
+"posted_at": "2026-12-15T14:46:57-0500",
+"img": "mac/img/1045776913.jpg"
+},
+{
+"productId": "1045775636",
+"url": "https://www.depop.com/products/shopellarjse-burgundy-ribbed-drawstring-wide-leg-2dd4/",
+"title": "Burgundy ribbed drawstring wide leg pants",
+"colour": "Burgundy",
+"size": "M",
+"posted_at": "2026-12-15T14:46:05-0500",
+"img": "mac/img/1045775636.jpg"
+},
 {
 "productId": "1045773506",
 "url": "https://www.depop.com/products/shppellarose-blue-button-neck-pullover-hoodie-629d/",
