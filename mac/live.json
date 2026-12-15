@@ -1,7 +1,43 @@
 {
-"updated": "2026-12-15T17:23:22-0500",
-"count": 1300,
+"updated": "2026-12-15T17:28:37-0500",
+"count": 1304,
 "items": [
+{
+"productId": "1046024748",
+"url": "https://www.depop.com/products/shopellaro2e-black-ribbed-half-zip-sweater-59f3/",
+"title": "Black ribbed half zip sweater dress",
+"colour": "Black",
+"size": "One size",
+"posted_at": "2026-12-15T17:28:27-0500",
+"img": "mac/img/1046024748.jpg"
+},
+{
+"productId": "1046023099",
+"url": "https://www.depop.com/products/shopetlarose-blue-zip-up-knitted-cardigan-edb3/",
+"title": "Blue zip up knitted cardigan jacket",
+"colour": "Blue",
+"size": "M",
+"posted_at": "2026-12-15T17:27:24-0500",
+"img": "mac/img/1046023099.jpg"
+},
+{
+"productId": "1046020476",
+"url": "https://www.depop.com/products/shopellirose-white-french-style-long-sleeve-bbf4/",
+"title": "White french style long sleeve button up shirt",
+"colour": "White",
+"size": "M",
+"posted_at": "2026-12-15T17:25:56-0500",
+"img": "mac/img/1046020476.jpg"
+},
+{
+"productId": "1046017774",
+"url": "https://www.depop.com/products/shopellarmse-black-batwing-sleeve-crew-neck-0f50/",
+"title": "Black batwing sleeve crew neck split dress",
+"colour": "Black",
+"size": "M",
+"posted_at": "2026-12-15T17:23:58-0500",
+"img": "mac/img/1046017774.jpg"
+},
 {
 "productId": "1046013790",
 "url": "https://www.depop.com/products/shopel7arose-yellow-pleated-sleeveless-knit-maxi-452e/",
