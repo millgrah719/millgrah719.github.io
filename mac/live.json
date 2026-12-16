@@ -1,7 +1,34 @@
 {
-"updated": "2026-12-15T23:41:40-0500",
-"count": 1433,
+"updated": "2026-12-15T23:46:53-0500",
+"count": 1436,
 "items": [
+{
+"productId": "1046568690",
+"url": "https://www.depop.com/products/seopellarose-red-long-sleeve-open-front-f873/",
+"title": "Red long sleeve open front casual cardigan",
+"colour": "Red",
+"size": "M",
+"posted_at": "2026-12-15T23:45:56-0500",
+"img": "mac/img/1046568690.jpg"
+},
+{
+"productId": "1046566450",
+"url": "https://www.depop.com/products/shovellarose-blue-mock-neck-knit-maxi-e06c/",
+"title": "Blue mock neck knit maxi dress",
+"colour": "Blue",
+"size": "One size",
+"posted_at": "2026-12-15T23:43:42-0500",
+"img": "mac/img/1046566450.jpg"
+},
+{
+"productId": "1046565147",
+"url": "https://www.depop.com/products/shopellar3se-brown-faux-leather-wide-leg-647c/",
+"title": "Brown faux leather wide leg pants",
+"colour": "Brown",
+"size": "M",
+"posted_at": "2026-12-15T23:42:25-0500",
+"img": "mac/img/1046565147.jpg"
+},
 {
 "productId": "1046550804",
 "url": "https://www.depop.com/products/snopellarose-green-oversized-side-slit-sweatshirt-6083/",
