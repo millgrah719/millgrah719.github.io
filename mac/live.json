@@ -1,7 +1,25 @@
 {
-"updated": "2026-12-16T04:05:03-0500",
-"count": 1495,
+"updated": "2026-12-16T04:10:30-0500",
+"count": 1497,
 "items": [
+{
+"productId": "1046713378",
+"url": "https://www.depop.com/products/shopezlarose-brown-chunky-cable-knit-crew-0305/",
+"title": "Brown chunky cable knit crew neck sweater",
+"colour": "Brown",
+"size": "One size",
+"posted_at": "2026-12-16T04:09:56-0500",
+"img": "mac/img/1046713378.jpg"
+},
+{
+"productId": "1046711991",
+"url": "https://www.depop.com/products/shopella1ose-beige-slim-fit-turtleneck-knit-864b/",
+"title": "Beige slim fit turtleneck knit sweater",
+"colour": "Cream",
+"size": "M",
+"posted_at": "2026-12-16T04:05:26-0500",
+"img": "mac/img/1046711991.jpg"
+},
 {
 "productId": "1046711715",
 "url": "https://www.depop.com/products/shopillarose-beige-ribbed-knit-long-sleeve-7158/",
