@@ -1,7 +1,25 @@
 {
-"updated": "2026-12-16T04:26:19-0500",
-"count": 1502,
+"updated": "2026-12-16T04:31:35-0500",
+"count": 1504,
 "items": [
+{
+"productId": "1046718098",
+"url": "https://www.depop.com/products/shopellahose-green-soft-crew-neck-knit-b521/",
+"title": "Green soft crew neck knit sweater",
+"colour": "Green",
+"size": "M",
+"posted_at": "2026-12-16T04:29:51-0500",
+"img": "mac/img/1046718098.jpg"
+},
+{
+"productId": "1046717498",
+"url": "https://www.depop.com/products/shopellarose-purple-fuzzy-knit-crew-neck-f412/",
+"title": "Purple fuzzy knit crew neck pullover sweater",
+"colour": "Purple",
+"size": "One size",
+"posted_at": "2026-12-16T04:26:54-0500",
+"img": "mac/img/1046717498.jpg"
+},
 {
 "productId": "1046715563",
 "url": "https://www.depop.com/products/sho9ellarose-pink-raglan-turtleneck-thick-sweater-6ee5/",
