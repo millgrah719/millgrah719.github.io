@@ -1,7 +1,25 @@
 {
-"updated": "2026-12-15T22:54:20-0500",
-"count": 1422,
+"updated": "2026-12-15T22:59:36-0500",
+"count": 1424,
 "items": [
+{
+"productId": "1046512458",
+"url": "https://www.depop.com/products/shopellarose-burgundy-round-neck-solid-color-c7d5/",
+"title": "Burgundy round neck solid color pullover sweater",
+"colour": "Burgundy",
+"size": "M",
+"posted_at": "2026-12-15T22:55:38-0500",
+"img": "mac/img/1046512458.jpg"
+},
+{
+"productId": "1046510809",
+"url": "https://www.depop.com/products/shopell2rose-black-raglan-turtleneck-thick-sweater-3b15/",
+"title": "Black raglan turtleneck thick sweater",
+"colour": "Black",
+"size": "M",
+"posted_at": "2026-12-15T22:54:20-0500",
+"img": "mac/img/1046510809.jpg"
+},
 {
 "productId": "1046492581",
 "url": "https://www.depop.com/products/shopeklarose-navy-loose-round-neck-pullover-a577/",
