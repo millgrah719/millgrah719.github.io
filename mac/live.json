@@ -1,7 +1,25 @@
 {
-"updated": "2026-12-15T22:22:44-0500",
-"count": 1416,
+"updated": "2026-12-15T22:27:59-0500",
+"count": 1418,
 "items": [
+{
+"productId": "1046472778",
+"url": "https://www.depop.com/products/shoiellarose-green-thick-knit-round-neck-a01f/",
+"title": "Green thick knit round neck sweater",
+"colour": "Green",
+"size": "M",
+"posted_at": "2026-12-15T22:25:02-0500",
+"img": "mac/img/1046472778.jpg"
+},
+{
+"productId": "1046470954",
+"url": "https://www.depop.com/products/shopellarqse-blue-oversized-side-slit-sweatshirt-a9c3/",
+"title": "Blue oversized side slit sweatshirt",
+"colour": "Blue",
+"size": "M",
+"posted_at": "2026-12-15T22:23:43-0500",
+"img": "mac/img/1046470954.jpg"
+},
 {
 "productId": "1046468375",
 "url": "https://www.depop.com/products/sho6ellarose-green-cotton-linen-button-wide-03c4/",
