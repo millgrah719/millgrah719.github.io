@@ -1,7 +1,34 @@
 {
-"updated": "2026-12-16T00:28:55-0500",
-"count": 1446,
+"updated": "2026-12-16T00:34:10-0500",
+"count": 1449,
 "items": [
+{
+"productId": "1046610962",
+"url": "https://www.depop.com/products/shopellarose-black-half-turtleneck-knit-midi-209a/",
+"title": "Black half turtleneck knit midi dress",
+"colour": "Black",
+"size": "M",
+"posted_at": "2026-12-16T00:31:46-0500",
+"img": "mac/img/1046610962.jpg"
+},
+{
+"productId": "1046609731",
+"url": "https://www.depop.com/products/shoqellarose-beige-fleece-lined-turtleneck-sweater-035f/",
+"title": "Beige fleece lined turtleneck sweater",
+"colour": "Cream",
+"size": "One size",
+"posted_at": "2026-12-16T00:30:19-0500",
+"img": "mac/img/1046609731.jpg"
+},
+{
+"productId": "1046608413",
+"url": "https://www.depop.com/products/shopkllarose-black-wool-blend-lapel-coat-94b7/",
+"title": "Black wool blend lapel coat",
+"colour": "Black",
+"size": "M",
+"posted_at": "2026-12-16T00:29:12-0500",
+"img": "mac/img/1046608413.jpg"
+},
 {
 "productId": "1046599931",
 "url": "https://www.depop.com/products/shopellarose-beige-chunky-knit-button-cardigan-74a5/",
