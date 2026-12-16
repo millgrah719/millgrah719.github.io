@@ -1,7 +1,25 @@
 {
-"updated": "2026-12-16T01:26:39-0500",
-"count": 1458,
+"updated": "2026-12-16T01:32:02-0500",
+"count": 1460,
 "items": [
+{
+"productId": "1046650650",
+"url": "https://www.depop.com/products/shopellavose-navy-open-front-long-sleeve-af14/",
+"title": "Navy open front long sleeve cardigan",
+"colour": "Navy",
+"size": "M",
+"posted_at": "2026-12-16T01:28:27-0500",
+"img": "mac/img/1046650650.jpg"
+},
+{
+"productId": "1046649823",
+"url": "https://www.depop.com/products/shosellarose-green-round-neck-solid-color-6414/",
+"title": "Green round neck solid color pullover sweater",
+"colour": "Green",
+"size": "M",
+"posted_at": "2026-12-16T01:26:54-0500",
+"img": "mac/img/1046649823.jpg"
+},
 {
 "productId": "1046648082",
 "url": "https://www.depop.com/products/sho7ellarose-grey-oversized-side-slit-sweatshirt-e281/",
