@@ -1,7 +1,25 @@
 {
-"updated": "2026-12-15T19:55:32-0500",
-"count": 1371,
+"updated": "2026-12-15T20:00:47-0500",
+"count": 1373,
 "items": [
+{
+"productId": "1046252181",
+"url": "https://www.depop.com/products/shzpellarose-pink-roll-neck-chunky-knit-fa2c/",
+"title": "Pink roll neck chunky knit sweater",
+"colour": "Pink",
+"size": "M",
+"posted_at": "2026-12-15T19:58:22-0500",
+"img": "mac/img/1046252181.jpg"
+},
+{
+"productId": "1046250529",
+"url": "https://www.depop.com/products/shodellarose-cream-stand-collar-double-zipper-8dbe/",
+"title": "Cream stand collar double zipper knit cardigan",
+"colour": "Cream",
+"size": "M",
+"posted_at": "2026-12-15T19:57:22-0500",
+"img": "mac/img/1046250529.jpg"
+},
 {
 "productId": "1046247634",
 "url": "https://www.depop.com/products/shoeellarose-brown-half-collar-buttoned-knit-fb6f/",
