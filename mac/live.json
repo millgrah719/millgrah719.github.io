@@ -1,7 +1,25 @@
 {
-"updated": "2026-12-15T21:40:41-0500",
-"count": 1407,
+"updated": "2026-12-15T21:45:56-0500",
+"count": 1409,
 "items": [
+{
+"productId": "1046414334",
+"url": "https://www.depop.com/products/sxopellarose-black-open-front-long-sleeve-9fdf/",
+"title": "Black open front long sleeve cardigan",
+"colour": "Black",
+"size": "M",
+"posted_at": "2026-12-15T21:44:41-0500",
+"img": "mac/img/1046414334.jpg"
+},
+{
+"productId": "1046409367",
+"url": "https://www.depop.com/products/shopellaro0e-beige-round-neck-solid-color-d53c/",
+"title": "Beige round neck solid color pullover sweater",
+"colour": "Cream",
+"size": "M",
+"posted_at": "2026-12-15T21:41:33-0500",
+"img": "mac/img/1046409367.jpg"
+},
 {
 "productId": "1046404801",
 "url": "https://www.depop.com/products/shopezlarose-yellow-wide-leg-pocket-harem-c59e/",
