@@ -1,7 +1,25 @@
 {
-"updated": "2026-12-15T19:18:55-0500",
-"count": 1352,
+"updated": "2026-12-15T19:24:09-0500",
+"count": 1354,
 "items": [
+{
+"productId": "1046198938",
+"url": "https://www.depop.com/products/shopellzrose-grey-ribbed-half-zip-sweater-be20/",
+"title": "Grey ribbed half zip sweater dress",
+"colour": "Grey",
+"size": "One size",
+"posted_at": "2026-12-15T19:23:15-0500",
+"img": "mac/img/1046198938.jpg"
+},
+{
+"productId": "1046196725",
+"url": "https://www.depop.com/products/shoperlarose-brown-zip-up-knitted-cardigan-1f8d/",
+"title": "Brown zip up knitted cardigan jacket",
+"colour": "Brown",
+"size": "M",
+"posted_at": "2026-12-15T19:21:35-0500",
+"img": "mac/img/1046196725.jpg"
+},
 {
 "productId": "1046191808",
 "url": "https://www.depop.com/products/syopellarose-grey-faux-suede-moto-zip-b40e/",
