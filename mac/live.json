@@ -1,7 +1,43 @@
 {
-"updated": "2026-12-16T01:32:02-0500",
-"count": 1460,
+"updated": "2026-12-16T01:37:21-0500",
+"count": 1464,
 "items": [
+{
+"productId": "1046655070",
+"url": "https://www.depop.com/products/shopexlarose-purple-hooded-windproof-drawstring-jacket-db0d/",
+"title": "Purple hooded windproof drawstring jacket",
+"colour": "Purple",
+"size": "M",
+"posted_at": "2026-12-16T01:36:43-0500",
+"img": "mac/img/1046655070.jpg"
+},
+{
+"productId": "1046654557",
+"url": "https://www.depop.com/products/shopeplarose-white-faux-fur-hooded-zip-750b/",
+"title": "White faux fur hooded zip jacket",
+"colour": "White",
+"size": "M",
+"posted_at": "2026-12-16T01:35:39-0500",
+"img": "mac/img/1046654557.jpg"
+},
+{
+"productId": "1046653705",
+"url": "https://www.depop.com/products/shopellarose-white-linen-ruffle-hem-harem-d751/",
+"title": "White linen ruffle hem harem capri pants",
+"colour": "White",
+"size": "M",
+"posted_at": "2026-12-16T01:34:05-0500",
+"img": "mac/img/1046653705.jpg"
+},
+{
+"productId": "1046653035",
+"url": "https://www.depop.com/products/shopellxrose-camel-raglan-turtleneck-thick-sweater-bc09/",
+"title": "Camel raglan turtleneck thick sweater",
+"colour": "Tan",
+"size": "M",
+"posted_at": "2026-12-16T01:32:54-0500",
+"img": "mac/img/1046653035.jpg"
+},
 {
 "productId": "1046650650",
 "url": "https://www.depop.com/products/shopellavose-navy-open-front-long-sleeve-af14/",
