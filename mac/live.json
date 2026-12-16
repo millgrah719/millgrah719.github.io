@@ -1,7 +1,34 @@
 {
-"updated": "2026-12-16T04:42:12-0500",
-"count": 1504,
+"updated": "2026-12-16T04:47:30-0500",
+"count": 1507,
 "items": [
+{
+"productId": "1046722795",
+"url": "https://www.depop.com/products/shopellirose-green-ribbed-pocket-long-sleeve-060e/",
+"title": "Green ribbed pocket long sleeve cardigan coat",
+"colour": "Green",
+"size": "M",
+"posted_at": "2026-12-16T04:47:10-0500",
+"img": "mac/img/1046722795.jpg"
+},
+{
+"productId": "1046722067",
+"url": "https://www.depop.com/products/shjpellarose-burgundy-fleece-lined-turtleneck-sweater-4fd0/",
+"title": "Burgundy fleece lined turtleneck sweater",
+"colour": "Burgundy",
+"size": "One size",
+"posted_at": "2026-12-16T04:44:21-0500",
+"img": "mac/img/1046722067.jpg"
+},
+{
+"productId": "1046721533",
+"url": "https://www.depop.com/products/shopellaroqe-green-zip-up-fleece-lined-0c8a/",
+"title": "Green zip up fleece lined hooded jacket",
+"colour": "Green",
+"size": "M",
+"posted_at": "2026-12-16T04:42:40-0500",
+"img": "mac/img/1046721533.jpg"
+},
 {
 "productId": "1046718098",
 "url": "https://www.depop.com/products/shopellahose-green-soft-crew-neck-knit-b521/",
