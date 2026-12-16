@@ -1,7 +1,25 @@
 {
-"updated": "2026-12-16T01:42:37-0500",
-"count": 1466,
+"updated": "2026-12-16T01:47:54-0500",
+"count": 1468,
 "items": [
+{
+"productId": "1046658725",
+"url": "https://www.depop.com/products/shopellaro1e-green-slim-half-turtleneck-knit-d504/",
+"title": "Green slim half turtleneck knit sweater",
+"colour": "Green",
+"size": "M",
+"posted_at": "2026-12-16T01:43:49-0500",
+"img": "mac/img/1046658725.jpg"
+},
+{
+"productId": "1046658246",
+"url": "https://www.depop.com/products/shopellaroqe-brown-diamond-quilted-button-jacket-8ef9/",
+"title": "Brown diamond quilted button jacket",
+"colour": "Brown",
+"size": "M",
+"posted_at": "2026-12-16T01:42:52-0500",
+"img": "mac/img/1046658246.jpg"
+},
 {
 "productId": "1046657278",
 "url": "https://www.depop.com/products/shepellarose-brown-cable-knit-round-neck-8652/",
